@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora gratis de coste de un plato (food cost) · Operadora Digital</title>
+<meta name="description" content="Calcula gratis cuánto te cuesta un plato y su food cost: ingredientes, gramos, precio por kilo y merma. Sin registro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main class="band"><div class="wrap legal" style="max-width:900px">
+<p><a href="index.html">← Operadora Digital</a></p>
+<h1>¿Cuánto te cuesta este plato?</h1>
+<p class="intro">Pon los ingredientes de una ración, cuánto pesan en el plato, el precio por kilo que pagas y la merma (lo que se pierde al limpiar o cocinar). Te sale el coste de la ración y el food cost. Sin registro: no se guarda nada.</p>
+
+<div class="panel" style="margin-top:20px;overflow-x:auto">
+<table>
+  <thead><tr><th>Ingrediente</th><th>Gramos en el plato</th><th>€/kg</th><th>Merma %</th><th>Coste</th></tr></thead>
+  <tbody id="rows"></tbody>
+</table>
+<p><button type="button" class="ghost" id="add">Añadir ingrediente</button></p>
+<div class="two">
+  <label for="pv">Precio de venta en carta (con IVA)<input id="pv" type="number" step="0.1" min="0" value="16.90" inputmode="decimal"></label>
+  <label for="iva">IVA de la carta<select id="iva"><option value="10" selected>10 % (hostelería)</option><option value="0">Ya sin IVA</option></select></label>
+</div>
+<p style="margin-top:18px">Coste de la ración: <span class="res" id="coste">—</span></p>
+<p>Food cost: <span class="res" id="fc">—</span> <span class="muted" id="aviso"></span></p>
+</div>
+
+<div class="panel tint" style="margin-top:24px">
+<h3>¿Y el resto de la carta?</h3>
+<p>Hacerlo plato a plato lleva tiempo. Mándanos la foto de tu carta y te calculamos gratis 3 platos; la carta entera, 99 € + IVA, en 48 h y sin reuniones.</p>
+<p><a class="cta" style="background:var(--blue);color:#fff" href="index.html#contacto">Pedir la muestra gratis</a></p>
+</div>
+<p class="muted" style="margin-top:20px">La merma convierte los gramos del plato en lo que compras: con un 50 % de merma, 175 g de pulpo cocido salen de 350 g en crudo. Cálculo orientativo.</p>
+</div></main>
+<footer class="band" style="padding-block:24px"><div class="wrap"><span>Operadora Digital · 100 % online</span><span><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></span></div></footer>
+<script>
+{
+  const rows=document.getElementById('rows');
+  const ej=[['Pulpo',175,14.5,50],['Patata',100,1.2,15],['Aceite de oliva',15,6,0],['Pimentón y sal',3,12,0]];
+  const num=x=>{const n=parseFloat(String(x).replace(',','.'));return isFinite(n)?n:0};
+  const eur=n=>n.toFixed(2).replace('.',',')+' €';
+  function addRow(d=['',0,0,0]){
+    const tr=document.createElement('tr');
+    tr.innerHTML='<td><input aria-label="Ingrediente"></td><td><input aria-label="Gramos en el plato" type="number" min="0" inputmode="decimal"></td><td><input aria-label="Precio por kilo" type="number" step="0.01" min="0" inputmode="decimal"></td><td><input aria-label="Merma en porcentaje" type="number" min="0" max="95" inputmode="decimal"></td><td class="c">—</td>';
+    const ins=tr.querySelectorAll('input');ins[0].value=d[0];ins[1].value=d[1]||'';ins[2].value=d[2]||'';ins[3].value=d[3]||'';
+    rows.append(tr);
+  }
+  function calc(){
+    let total=0;
+    for(const tr of rows.children){
+      const i=tr.querySelectorAll('input');
+      const g=num(i[1].value),p=num(i[2].value),m=Math.min(num(i[3].value),95);
+      const c=g/(1-m/100)/1000*p; total+=c;
+      tr.querySelector('.c').textContent=g&&p?eur(c):'—';
+    }
+    const pv=num(document.getElementById('pv').value),iva=num(document.getElementById('iva').value);
+    const sin=pv/(1+iva/100);
+    document.getElementById('coste').textContent=eur(total);
+    const fc=sin>0?total/sin*100:0;
+    document.getElementById('fc').textContent=sin>0?fc.toFixed(1).replace('.',',')+' %':'—';
+    document.getElementById('aviso').textContent=sin>0?(fc>35?'Se pasa: revisa precio o ración.':fc>30?'Justo: vigílalo.':'Bien.'):'';
+  }
+  ej.forEach(addRow);
+  document.getElementById('add').addEventListener('click',()=>{addRow();calc()});
+  document.addEventListener('input',calc);
+  calc();
+}
+</script>
+</body>
+</html>
