@@ -27,6 +27,7 @@
 </div>
 <p style="margin-top:18px">Coste de la ración: <span class="res" id="coste">—</span></p>
 <p>Food cost: <span class="res" id="fc">—</span> <span class="muted" id="aviso"></span></p>
+<p>Te deja por ración (sin IVA, antes de personal y gastos): <span class="res" id="deja">—</span></p>
 </div>
 
 <div class="panel tint" style="margin-top:24px">
@@ -62,7 +63,8 @@
     document.getElementById('coste').textContent=eur(total);
     const fc=sin>0?total/sin*100:0;
     document.getElementById('fc').textContent=sin>0?fc.toFixed(1).replace('.',',')+' %':'—';
-    document.getElementById('aviso').textContent=sin>0?(fc>35?'Se pasa: revisa precio o ración.':fc>30?'Justo: vigílalo.':'Bien.'):'';
+    document.getElementById('aviso').textContent=sin>0?(fc>35?'Por encima del 28-35 % habitual: revisa precio o ración.':fc>=28?'Dentro del 28-35 % habitual: mira si los euros que deja compensan.':'Por debajo del 28-35 % habitual.'):'';
+    document.getElementById('deja').textContent=sin>0?eur(sin-total):'—';
   }
   ej.forEach(addRow);
   document.getElementById('add').addEventListener('click',()=>{addRow();calc()});
