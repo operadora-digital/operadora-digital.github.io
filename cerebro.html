@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El Cerebro de tu restaurante: tu IA con tus datos · Operadora Digital</title>
+<meta name="description" content="Preparamos tu IA (ChatGPT, Gemini o Claude) con tu carta, tus costes, tus proveedores y el papel de cada plato. Órdenes cortas como FACTURA o CARTA, desde el móvil. Lo monta un cocinero. 149 € + IVA, pago único.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --negro:#0D0C0B; --negro2:#161412; --hueso:#EEE7DB; --gris:#A39A8C; --linea:#2B2825;
+  --pimenton:#C4502F; --papel:#F3EEE4; --tinta:#1C1915; --verde:#7FB48A;
+  --serif:'Fraunces',Georgia,serif; --sans:'Manrope',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--negro);color:var(--hueso);font:400 17px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--hueso)}
+:focus-visible{outline:2px solid var(--pimenton);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:28px;padding-right:28px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.05}
+h1{font-size:clamp(2.4rem,4.7vw,4.2rem);letter-spacing:-.015em;max-width:15ch}
+h2{font-size:clamp(2rem,3.8vw,3.2rem);letter-spacing:-.01em;max-width:18ch}
+h3{font-size:1.45rem}
+p{margin:0}
+.btn{display:inline-block;background:var(--hueso);color:var(--negro);font:600 1rem/1 var(--sans);padding:19px 30px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:#fff}
+.btn.lineal{background:transparent;color:var(--hueso);border:1px solid #5a534b}
+.btn.lineal:hover{border-color:var(--hueso)}
+
+/* cabecera */
+.top{position:absolute;top:0;left:0;right:0;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:24px;padding-bottom:24px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--hueso)}
+.logo svg{width:30px;height:30px}
+.logo b{font:500 1.25rem/1 var(--serif);letter-spacing:.01em;white-space:nowrap}
+.top nav{display:flex;gap:30px;align-items:center}
+.top nav a{text-decoration:none;font-size:.95rem;color:var(--gris)}
+.top nav a:hover{color:var(--hueso)}
+.top nav a.btn{color:var(--negro);padding:13px 20px;font-size:.92rem;white-space:nowrap}
+@media (max-width:820px){.top nav a:not(.btn){display:none}}
+@media (max-width:420px){.top nav a.btn{padding:11px 14px;font-size:.85rem}.logo b{font-size:1.05rem}.logo svg{width:24px;height:24px}}
+
+/* portada */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;background:var(--negro)}
+.hero .foto{position:absolute;inset:0;background:url(img/pulpo.jpg) left 16vw center/cover no-repeat}
+.hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--negro) 30%,rgba(13,12,11,.85) 46%,rgba(13,12,11,0) 70%),linear-gradient(0deg,var(--negro),rgba(13,12,11,0) 30%)}
+.hero .wrap{position:relative;width:100%;padding-top:130px;padding-bottom:90px}
+.hero .lead{font-size:1.2rem;color:#CFC6B8;margin:28px 0 36px;max-width:30em}
+.hero .acciones{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.datos{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:56px;padding-top:26px;border-top:1px solid var(--linea);max-width:680px}
+.datos div{font-size:.95rem;color:var(--gris)}
+.datos b{display:block;font:500 1.7rem/1.1 var(--serif);color:var(--hueso);margin-bottom:4px}
+@media (max-width:820px){
+  .hero{display:block;min-height:0}
+  .hero .foto{position:relative;height:62vw;max-height:420px;background-position:70% center}
+  .hero .foto::after{background:linear-gradient(0deg,var(--negro),rgba(13,12,11,0) 45%)}
+  .hero .wrap{padding-top:8px;padding-bottom:64px}
+  .top{position:absolute}
+}
+
+/* bloques */
+section.bloque{padding:120px 0;border-top:1px solid var(--linea)}
+.intro{color:var(--gris);font-size:1.12rem;max-width:36em;margin-top:20px}
+@media (max-width:820px){section.bloque{padding:80px 0}}
+
+/* el ejemplo */
+.ejemplo{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.ejemplo .texto p+p{margin-top:16px}
+@media (max-width:900px){.ejemplo{grid-template-columns:1fr;gap:48px}}
+.ticket{position:relative;width:100%;max-width:440px;margin:0 auto;background:var(--papel);color:var(--tinta);font-family:var(--mono);font-size:14px;line-height:1.55;
+  padding:40px 28px 34px;transform:rotate(-1.5deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.8);
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 10px) no-repeat,radial-gradient(circle 6px at 7px 100%,#0000 98%,#000) bottom/14px 10px repeat-x;
+          mask:linear-gradient(#000 0 0) top/100% calc(100% - 10px) no-repeat,radial-gradient(circle 6px at 7px 100%,#0000 98%,#000) bottom/14px 10px repeat-x}
+.ticket .nota-t{display:block;text-align:center;font:500 12px/1 var(--sans);color:#7a7166;margin-bottom:14px}
+.ticket .t-cab{text-align:center;border-bottom:1px dashed #a89f92;padding-bottom:12px;margin-bottom:12px}
+.ticket .t-cab b{display:block;font-size:16px;font-weight:500}
+.ticket table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.ticket th{font-weight:400;color:#7a7166;font-size:12px;text-align:right;padding:0 0 6px}
+.ticket th:first-child,.ticket td:first-child{text-align:left}
+.ticket td{text-align:right;padding:3px 0}
+.t-sep{border-top:1px dashed #a89f92;margin:12px 0}
+.t-fila{display:flex;justify-content:space-between;gap:12px}
+.t-fila.grande{font-size:16px;font-weight:500}
+.t-mal{color:#B0381E;font-weight:500}
+.t-bien{color:#2C7A45;font-weight:500}
+.t-acc p{margin:4px 0}
+@media (max-width:480px){.ticket{font-size:12.5px;padding:34px 16px 28px}}
+
+/* cómo funciona */
+.proceso{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.proceso img{width:100%;height:auto;display:block;border-radius:4px}
+.pasos{list-style:none;counter-reset:paso;padding:0;margin:44px 0 0}
+.pasos li{counter-increment:paso;display:grid;grid-template-columns:56px 1fr;gap:0 18px;padding:22px 0;border-top:1px solid var(--linea)}
+.pasos li::before{content:counter(paso);grid-row:span 2;font:500 2.4rem/1 var(--serif);color:var(--pimenton)}
+.pasos p{color:var(--gris);margin-top:6px}
+@media (max-width:900px){.proceso{grid-template-columns:1fr;gap:44px}}
+
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:56px}
+.dos ul{list-style:none;margin:20px 0 0;padding:0}
+.dos li{padding:14px 0;border-top:1px solid var(--linea);color:var(--gris)}
+.dos li b{color:var(--hueso);font-weight:600}
+@media (max-width:820px){.dos{grid-template-columns:1fr;gap:40px}}
+
+/* precio */
+.precio{display:grid;grid-template-columns:auto 1fr;gap:80px;align-items:start;margin-top:56px}
+.cifra{font:400 clamp(5rem,11vw,8.5rem)/.85 var(--serif);letter-spacing:-.03em}
+.cifra small{display:block;font:500 1rem/1.4 var(--sans);letter-spacing:0;color:var(--gris);margin-top:18px}
+.condic{list-style:none;padding:0;margin:0}
+.condic li{padding:16px 0;border-top:1px solid var(--linea);display:grid;grid-template-columns:190px 1fr;gap:16px}
+.condic li span{color:var(--gris)}
+.condic li.lanz{border-top:1px solid var(--pimenton)}
+.condic li.lanz b{color:var(--pimenton)}
+@media (max-width:820px){.precio{grid-template-columns:1fr;gap:36px}.condic li{grid-template-columns:1fr;gap:2px}}
+
+.honesto{display:grid;grid-template-columns:1fr 1.15fr;gap:72px}
+.honesto ul{list-style:none;margin:0;padding:0}
+.honesto li{padding:16px 0;border-top:1px solid var(--linea);color:var(--gris)}
+.honesto li b{color:var(--hueso);font-weight:600}
+@media (max-width:820px){.honesto{grid-template-columns:1fr;gap:28px}}
+
+.faq{margin-top:40px;max-width:820px}
+.faq details{border-top:1px solid var(--linea)}
+.faq details:last-child{border-bottom:1px solid var(--linea)}
+.faq summary{cursor:pointer;list-style:none;padding:24px 48px 24px 0;font:500 1.35rem/1.3 var(--serif);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:20px;font:300 1.8rem/1 var(--sans);color:var(--pimenton)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--gris);padding:0 0 24px;max-width:42em}
+.faq a,.contacto a{color:var(--hueso)}
+
+/* contacto */
+.contacto{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+.contacto .pasa{margin-top:22px;color:var(--gris)}
+form{background:var(--negro2);border:1px solid var(--linea);border-radius:6px;padding:36px;display:grid;gap:22px}
+label{display:grid;gap:8px;font-weight:600;font-size:.98rem}
+label span{font-weight:400;color:var(--gris);font-size:.9rem}
+input,textarea{font:400 1rem/1.4 var(--sans);color:var(--hueso);border:1px solid #3d3833;border-radius:4px;padding:14px 15px;background:var(--negro);width:100%}
+input::placeholder,textarea::placeholder{color:#6f675d}
+textarea{min-height:100px;resize:vertical}
+input:focus,textarea:focus{outline:1px solid var(--hueso);border-color:var(--hueso)}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:.92rem;color:var(--gris)}
+.check input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--pimenton)}
+form .btn{width:100%}
+.out{display:none;border-left:2px solid var(--pimenton);padding:4px 0 4px 16px}
+.out.on{display:block}
+.out pre{white-space:pre-wrap;font:400 .85rem/1.5 var(--mono);background:var(--negro);padding:12px;border-radius:4px;margin:10px 0;color:#CFC6B8}
+.out .err{color:#E8836A;font-weight:500}
+.ghost{background:none;color:var(--hueso);border:1px solid #3d3833;border-radius:999px;padding:10px 16px;font:500 .92rem var(--sans);cursor:pointer}
+@media (max-width:860px){.contacto{grid-template-columns:1fr;gap:36px}form{padding:24px}}
+
+footer{border-top:1px solid var(--linea);padding:48px 0 64px;color:var(--gris);font-size:.92rem}
+footer .pie{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 24px}
+footer a{color:var(--gris)}
+@media (prefers-reduced-motion:no-preference){
+  .hero .foto{animation:entra 1.6s ease-out both}
+  @keyframes entra{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+}
+</style>
+<!-- seo-od -->
+<link rel="canonical" href="https://operadoradigital.es/cerebro.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Operadora Digital">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://operadoradigital.es/cerebro.html">
+<meta property="og:title" content="El Cerebro de tu restaurante: tu IA con tus datos · Operadora Digital">
+<meta property="og:description" content="Preparamos tu IA (ChatGPT, Gemini o Claude) con tu carta, tus costes, tus proveedores y el papel de cada plato. Órdenes cortas como FACTURA o CARTA, desde el móvil. Lo monta un cocinero. 149 € + IVA, pago único.">
+<meta property="og:image" content="https://operadoradigital.es/img/pulpo.jpg">
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="index.html" aria-label="Operadora Digital, inicio">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 32 L46 14 M14 32 L46 50 M46 14 L46 50" stroke="#EEE7DB" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="14" cy="32" r="8" fill="#C4502F"/><circle cx="46" cy="14" r="6" fill="#0D0C0B" stroke="#EEE7DB" stroke-width="3"/><circle cx="46" cy="50" r="6" fill="#EEE7DB"/></svg>
+    <b>Operadora Digital</b>
+  </a>
+  <nav aria-label="Secciones">
+    <a href="#ejemplo">Un ejemplo</a>
+    <a href="#como">Cómo funciona</a>
+    <a href="#precio">Precio</a>
+    <a class="btn" href="#contacto" data-goatcounter-click="cerebro-nav">Quiero el mío</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="foto" role="img" aria-label="Plato de pulpo a la gallega sobre pizarra negra"></div>
+  <div class="wrap">
+    <h1>Tu IA no conoce tu restaurante. Te la dejamos preparada para que sí.</h1>
+    <p class="lead">Le metemos tu carta, tus costes, tus proveedores y lo que es cada plato para ti. Funciona en la IA que ya uses: ChatGPT, Gemini o Claude, también en su versión gratis. Después le escribes, o le hablas desde el móvil, órdenes cortas como FACTURA o CARTA, y te contesta con tus números. Lo monta un cocinero y no hace falta saber nada de inteligencia artificial.</p>
+    <div class="acciones">
+      <a class="btn" href="#contacto" data-goatcounter-click="cerebro-hero">Quiero el de mi restaurante</a>
+      <a class="btn lineal" href="#ejemplo">Ver un ejemplo</a>
+    </div>
+    <div class="datos">
+      <div><b>149&nbsp;€</b>+ IVA, pago único</div>
+      <div><b>10&nbsp;min</b>para instalarlo</div>
+      <div><b>Tu IA</b>ChatGPT, Gemini o Claude</div>
+      <div><b>0</b>reuniones, todo por correo</div>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" id="ejemplo">
+  <div class="wrap">
+    <h2>La misma pregunta, con tus datos detrás</h2>
+    <p class="intro">Si le preguntas a cualquier IA si te compensa comprar las croquetas hechas, solo puede contestarte «depende». El Cerebro sabe cuánto te cuestan, cuánto tarda tu cocina en hacerlas, cuántas vendes y que son la razón por la que viene tu gente.</p>
+    <div class="dos">
+      <div>
+        <h3>Lo que le escribes</h3>
+        <ul><li><b>COMPRAR O HACER croquetas</b></li></ul>
+      </div>
+      <div>
+        <h3>Lo que contesta</h3>
+        <ul>
+          <li><b>Comprarlas te ahorraría 0,57&nbsp;€ por ración</b>, contando la hora y media de tu segunda de cocina por tanda: unos 216&nbsp;€ al mes con las 380 raciones que vendes.</li>
+          <li><b>Pero no te lo recomiendo sin más:</b> son la seña de la casa y salen en tus reseñas. Cambiarlas puede costar más de lo que ahorras.</li>
+          <li><b>Lo que sí haría:</b> abaratar lo casero (tandas más grandes, organizar el trabajo) o revisar el precio de la ración. Decides tú.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="intro" style="font-size:.95rem">Ejemplo con un restaurante inventado, la Taberna El Pósito. Respuesta real del Cerebro en ChatGPT gratis (diciembre de 2026), resumida. Las cuentas están comprobadas a mano.</p>
+  </div>
+</section>
+
+<section class="bloque">
+  <div class="wrap honesto">
+    <div>
+      <h2>No todo se decide por el food cost</h2>
+      <p class="intro">Un plato puede dejar poco a propósito: el menú del día que llena el comedor entre semana, o las croquetas por las que te conocen. Una hoja de cálculo te diría que los quites. El Cerebro sabe qué papel tiene cada plato y te da los números y lo que arriesgas.</p>
+    </div>
+    <ul>
+      <li><b>Euros, no solo porcentajes.</b> Un plato al 34&nbsp;% que te deja 12&nbsp;€ puede valer más que uno al 20&nbsp;% que te deja 5&nbsp;€. Te dice las dos cosas.</li>
+      <li><b>Tu carta clasificada con tus ventas:</b> los platos que funcionan, los que se venden pero dejan poco, los que dejan mucho y nadie pide, y los que sobran.</li>
+      <li><b>Comprar o hacer con la mano de obra contada</b>, no solo la materia prima.</li>
+      <li><b>De dónde sale cada número:</b> separa lo que sale de tus facturas de lo aproximado, y si le falta un dato te lo pide en vez de inventarlo.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="bloque">
+  <div class="wrap">
+    <h2>Lo que le pides, en una palabra</h2>
+    <div class="dos">
+      <ul>
+        <li><b>FACTURA</b> + foto: qué ha subido, cuánto te cuesta en cada plato y al mes.</li>
+        <li><b>CARTA</b>: tu carta revisada con tus ventas y las 3 cosas que más dinero mueven.</li>
+        <li><b>PLATO</b>: el coste de un plato nuevo y a cuánto venderlo.</li>
+      </ul>
+      <ul>
+        <li><b>COMPRAR O HACER</b>: si te compensa elaborar algo o comprarlo hecho.</li>
+        <li><b>ALERGIA</b>: lo que dicen tus fichas firmadas, y nada más. Si no hay ficha, dice que no lo sabe.</li>
+        <li><b>RESEÑA, PEDIDO, MENÚ, CIERRE, GRUPO</b> y más, con tus normas y tu forma de hablar.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" id="como">
+  <div class="wrap">
+    <h2>Cómo funciona</h2>
+    <ol class="pasos">
+      <li><h3>Nos mandas lo que tengas, como lo tengas</h3><p>Por correo: foto de la carta, tus últimas facturas, los platos que más vendes y cómo los haces, y qué plato es especial para ti. Aunque esté desordenado: ordenarlo es trabajo nuestro.</p></li>
+      <li><h3>Un cocinero lo ordena y lo prueba</h3><p>Preparamos tu Cerebro y lo probamos con tus propios datos antes de entregártelo. En 48 horas laborables.</p></li>
+      <li><h3>Lo instalas en tu cuenta en 10 minutos</h3><p>Con una guía paso a paso, en tu ChatGPT (también la versión gratis), Gemini o Claude. Te llega con tres pruebas para el primer día y lo que ya hemos visto en tus números.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="bloque" id="precio">
+  <div class="wrap">
+    <h2>Precio</h2>
+    <div class="precio">
+      <div class="cifra">149&nbsp;€<small>+ IVA, pago único</small></div>
+      <ul class="condic">
+        <li><b>Incluye</b><span>Tu Cerebro preparado con tus datos, las órdenes listas, la guía de instalación y una ronda de correcciones en los 7 días siguientes a la entrega.</span></li>
+        <li><b>Con el escandallo</b><span>Cerebro + escandallo de toda tu carta (hasta 30 platos): 199&nbsp;€ + IVA.</span></li>
+        <li><b>Si no funciona</b><span>Si no conseguimos que funcione en tu cuenta, lo arreglamos sin coste. Si no llegamos a entregarlo, te devolvemos lo pagado.</span></li>
+        <li><b>Sin cuotas</b><span>Lo que compras es tuyo y se queda en tu cuenta.</span></li>
+        <li><b>Opcional: copiloto</b><span>49&nbsp;€ al mes, sin permanencia: nos reenvías tus facturas, ponemos al día tu Cerebro y te decimos qué ha subido y qué platos tocar. Requiere tener hecho el escandallo.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloque">
+  <div class="wrap honesto">
+    <div>
+      <h2>Lo que no es</h2>
+      <p class="intro">Mejor que lo sepas antes de pagar.</p>
+    </div>
+    <ul>
+      <li><b>No hace nada solo.</b> No lee tu correo ni se conecta a tu TPV: tú le pasas la factura y te contesta.</li>
+      <li><b>No firma alérgenos ni sustituye a tu cocina.</b> Solo repite lo que dicen tus fichas firmadas.</li>
+      <li><b>Se puede equivocar, como cualquier IA.</b> Por eso enseña de dónde sale cada número y marca lo que hay que revisar antes de aplicarlo.</li>
+      <li><b>Hay que tenerlo al día.</b> Si cambias carta o proveedores, se actualiza su documento (tú mismo o con el copiloto).</li>
+    </ul>
+  </div>
+</section>
+
+<section class="bloque">
+  <div class="wrap">
+    <h2>Preguntas</h2>
+    <div class="faq">
+      <details><summary>¿Tengo que saber de inteligencia artificial?</summary><p>No. Escribes una palabra, como FACTURA, y le pasas lo que te pida. Si no sabes qué pedirle, escribes AYUDA.</p></details>
+      <details><summary>¿Tengo que usar ChatGPT?</summary><p>No. Te lo dejamos en la que ya uses: ChatGPT, Gemini o Claude. Si no usas ninguna, te recomendamos empezar por ChatGPT en su versión gratis, que es donde más lo hemos probado.</p></details>
+      <details><summary>¿Tengo que pagar una IA aparte?</summary><p>No. Funciona en la versión gratuita de ChatGPT y te explicamos cómo sacarle partido. Si un día se te queda corta, te decimos qué versión de pago te compensa. No cobramos comisión por recomendarla.</p></details>
+      <details><summary>¿Dónde quedan mis datos?</summary><p>En tu propia cuenta: nosotros no guardamos contraseñas ni entramos en ella. En la guía te enseñamos a desactivar en ChatGPT «Mejorar el modelo para todos» (Configuración, Controles de datos) para que tus conversaciones no se usen para entrenar la IA. Lo que nos mandas para prepararlo lo tratamos como dice la <a href="privacidad.html">política de privacidad</a>.</p></details>
+      <details><summary>¿Y si no tengo escandallos ni fichas?</summary><p>Lo preparamos con lo que tengas y marcamos lo que falta, para que la IA te lo pida en vez de inventarlo. Si quieres toda la carta calculada, coge el Cerebro con el escandallo.</p></details>
+      <details><summary>¿En qué se diferencia del escandallo?</summary><p>El escandallo es una foto de tu carta hoy. El Cerebro es para el día a día: cada factura nueva, cada plato nuevo, cada duda en sala. Puedes empezar por cualquiera de los dos.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" id="contacto">
+  <div class="wrap contacto">
+    <div>
+      <h2>Pide el Cerebro de tu restaurante</h2>
+      <p class="intro">Escríbenos con el nombre de tu restaurante y te contestamos con lo que necesitamos y el enlace de pago. Sin reuniones.</p>
+    </div>
+    <div>
+      <a class="btn" style="color:var(--negro)" data-goatcounter-click="pedir-cerebro" href="mailto:iapararestaurantes.es@gmail.com?subject=Cerebro%20de%20mi%20restaurante&amp;body=Restaurante%3A%20%0ACiudad%3A%20%0A%C2%BFLo%20quieres%20con%20el%20escandallo%20de%20la%20carta%3F%20">Escribir por correo</a>
+      <p class="pasa">O escribe a <a href="mailto:iapararestaurantes.es@gmail.com?subject=Cerebro%20de%20mi%20restaurante" data-goatcounter-click="correo-cerebro">iapararestaurantes.es@gmail.com</a> con el asunto «Cerebro de mi restaurante». ¿Prefieres empezar por algo más sencillo? <a href="index.html#contacto">Pide gratis 3 platos de tu escandallo</a>.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap pie">
+    <p>Operadora Digital. Escandallos para hostelería, 100&nbsp;% online, en toda España.</p>
+    <ul>
+      <li><a href="index.html">Escandallo de tu carta</a></li>
+      <li><a href="calculadora.html">Calculadora gratis</a></li>
+      <li><a href="socios.html">Programa de socios</a></li>
+      <li><a href="aviso-legal.html">Aviso legal</a></li>
+      <li><a href="privacidad.html">Privacidad</a></li>
+      <li><a href="condiciones.html">Condiciones</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script data-goatcounter="https://operadoradigital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
