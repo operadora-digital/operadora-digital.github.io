@@ -430,15 +430,16 @@ footer a{color:var(--gris)}
   <div class="wrap contacto">
     <div>
       <h2>Calcula gratis 3 platos de tu carta</h2>
-      <p class="intro">Rellena esto y se abrirá tu correo con todo escrito. Adjunta la foto de la carta y envíalo.</p>
+      <p class="intro">Solo necesitamos 3 platos y su precio. Nada de albaranes ni facturas: lo calculamos con precios de mercado y te mandamos cada plato hecho en casa y comprado hecho, para que compares.</p>
       <p class="pasa">También puedes escribir directamente a <a href="mailto:iapararestaurantes.es@gmail.com?subject=Muestra%20de%20escandallo" data-goatcounter-click="correo-index">iapararestaurantes.es@gmail.com</a> con el asunto «Muestra de escandallo».</p>
     </div>
     <form id="f" novalidate>
       <label for="local">Nombre del restaurante<input id="local" autocomplete="organization" placeholder="Bar La Plaza" required></label>
       <label for="platos">Los 3 platos que quieres en la muestra <span>con su precio en carta</span><textarea id="platos" placeholder="Pulpo a la gallega 16,90 €, entrecot 21 €, croquetas 9 €" required></textarea></label>
-      <label for="carta">Enlace a tu carta <span>opcional: también puedes adjuntar la foto en el correo</span><input id="carta" type="url" inputmode="url" placeholder="https://"></label>
+      <label for="email">Tu correo <span>para mandarte la muestra</span><input id="email" type="email" autocomplete="email" inputmode="email" placeholder="tu@correo.com" required></label>
+      <label for="carta">Enlace a tu carta <span>opcional</span><input id="carta" type="url" inputmode="url" placeholder="https://"></label>
       <label class="check"><input id="priv" type="checkbox"> <span>He leído la <a href="privacidad.html">política de privacidad</a>. Usaremos tus datos solo para contestarte.</span></label>
-      <button class="btn" type="submit" data-goatcounter-click="preparar-correo">Preparar mi correo</button>
+      <button class="btn" type="submit" data-goatcounter-click="enviar-muestra">Pedir mi muestra gratis</button>
       <div class="out" id="out" role="status" aria-live="polite"></div>
     </form>
   </div>
@@ -461,27 +462,27 @@ footer a{color:var(--gris)}
 
 <script>
 {
-  const f=document.getElementById('f'),out=document.getElementById('out');
+  const f=document.getElementById('f'),out=document.getElementById('out'),btn=f.querySelector('button[type=submit]');
   const v=id=>document.getElementById(id).value.trim();
-  f.addEventListener('submit',e=>{
+  const msg=(t,c)=>{out.className='out on';out.textContent='';const p=document.createElement('p');if(c)p.className=c;p.textContent=t;out.append(p)};
+  f.addEventListener('submit',async e=>{
     e.preventDefault();
-    out.className='out on';out.textContent='';
     const falta=[];
     if(!v('local'))falta.push('el nombre del restaurante');
     if(!v('platos'))falta.push('los tres platos');
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email')))falta.push('un correo válido');
     if(!document.getElementById('priv').checked)falta.push('marcar la casilla de privacidad');
-    if(falta.length){const p=document.createElement('p');p.className='err';p.textContent='Falta '+falta.join(', ')+'.';out.append(p);return}
-    const asunto='Muestra de escandallo';
-    const cuerpo='Restaurante: '+v('local')+'\nPlatos para la muestra: '+v('platos')+'\nCarta: '+(v('carta')||'la adjunto en foto')+'\n';
-    const href='mailto:iapararestaurantes.es@gmail.com?subject='+encodeURIComponent(asunto)+'&body='+encodeURIComponent(cuerpo);
-    const p=document.createElement('p');
-    const a=document.createElement('a');a.href=href;a.textContent='Abrir mi correo con todo escrito';a.style.fontWeight='600';
-    p.append(a,'. Adjunta la foto de la carta y envíalo. El correo no sale hasta que tú lo envías.');
-    const pre=document.createElement('pre');pre.textContent='Para: iapararestaurantes.es@gmail.com\nAsunto: '+asunto+'\n\n'+cuerpo;
-    const b=document.createElement('button');b.type='button';b.className='ghost';b.textContent='Copiar el texto';
-    b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(pre.textContent);b.textContent='Copiado'}catch(err){b.textContent='No se pudo copiar: selecciónalo a mano'}});
-    out.append(p,pre,b);
-    location.href=href;
+    if(falta.length){msg('Falta '+falta.join(', ')+'.','err');return}
+    btn.disabled=true;msg('Enviando…');
+    try{
+      const r=await fetch('https://formsubmit.co/ajax/iapararestaurantes.es@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'Muestra de escandallo: '+v('local'),_template:'table',_replyto:v('email'),Restaurante:v('local'),Platos:v('platos'),Correo:v('email'),Carta:v('carta')||'(sin enlace)'})});
+      const d=await r.json().catch(()=>({}));
+      if(!r.ok||String(d.success)==='false')throw new Error(d.message||r.status);
+      f.reset();msg('Recibido. Te mandamos la muestra de tus 3 platos a '+'tu correo en un máximo de 3 días laborables. Si no la ves, mira en correo no deseado.');
+      if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'muestra-enviada',event:true});
+    }catch(err){
+      msg('No se ha podido enviar. Escríbenos a iapararestaurantes.es@gmail.com con el asunto «Muestra de escandallo» y los 3 platos con su precio.','err');
+    }finally{btn.disabled=false}
   });
 }
 </script>
