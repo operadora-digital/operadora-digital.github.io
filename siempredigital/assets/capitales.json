@@ -1,0 +1,336 @@
+[
+ {
+  "ccaa": "Andalucía",
+  "tv": [
+   "Canal Sur",
+   "https://www.canalsur.es/"
+  ],
+  "capitales": [
+   {
+    "n": "Almería",
+    "c": "04013"
+   },
+   {
+    "n": "Cádiz",
+    "c": "11012"
+   },
+   {
+    "n": "Córdoba",
+    "c": "14021"
+   },
+   {
+    "n": "Granada",
+    "c": "18087"
+   },
+   {
+    "n": "Huelva",
+    "c": "21041"
+   },
+   {
+    "n": "Jaén",
+    "c": "23050"
+   },
+   {
+    "n": "Málaga",
+    "c": "29067"
+   },
+   {
+    "n": "Sevilla",
+    "c": "41091"
+   }
+  ]
+ },
+ {
+  "ccaa": "Aragón",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Huesca",
+    "c": "22125"
+   },
+   {
+    "n": "Teruel",
+    "c": "44216"
+   },
+   {
+    "n": "Zaragoza",
+    "c": "50297"
+   }
+  ]
+ },
+ {
+  "ccaa": "Asturias",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Oviedo",
+    "c": "33044"
+   }
+  ]
+ },
+ {
+  "ccaa": "Illes Balears",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Palma",
+    "c": "07040"
+   }
+  ]
+ },
+ {
+  "ccaa": "Canarias",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Las Palmas de Gran Canaria",
+    "c": "35016"
+   },
+   {
+    "n": "Santa Cruz de Tenerife",
+    "c": "38038"
+   }
+  ]
+ },
+ {
+  "ccaa": "Cantabria",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Santander",
+    "c": "39075"
+   }
+  ]
+ },
+ {
+  "ccaa": "Castilla y León",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Burgos",
+    "c": "09059"
+   },
+   {
+    "n": "León",
+    "c": "24089"
+   },
+   {
+    "n": "Palencia",
+    "c": "34120"
+   },
+   {
+    "n": "Salamanca",
+    "c": "37274"
+   },
+   {
+    "n": "Segovia",
+    "c": "40194"
+   },
+   {
+    "n": "Soria",
+    "c": "42173"
+   },
+   {
+    "n": "Valladolid",
+    "c": "47186"
+   },
+   {
+    "n": "Zamora",
+    "c": "49275"
+   },
+   {
+    "n": "Ávila",
+    "c": "05019"
+   }
+  ]
+ },
+ {
+  "ccaa": "Castilla-La Mancha",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Albacete",
+    "c": "02003"
+   },
+   {
+    "n": "Ciudad Real",
+    "c": "13034"
+   },
+   {
+    "n": "Cuenca",
+    "c": "16078"
+   },
+   {
+    "n": "Guadalajara",
+    "c": "19130"
+   },
+   {
+    "n": "Toledo",
+    "c": "45168"
+   }
+  ]
+ },
+ {
+  "ccaa": "Cataluña",
+  "tv": [
+   "TV3",
+   "https://www.ccma.cat/tv3/"
+  ],
+  "capitales": [
+   {
+    "n": "Barcelona",
+    "c": "08019"
+   },
+   {
+    "n": "Girona",
+    "c": "17079"
+   },
+   {
+    "n": "Lleida",
+    "c": "25120"
+   },
+   {
+    "n": "Tarragona",
+    "c": "43148"
+   }
+  ]
+ },
+ {
+  "ccaa": "Comunitat Valenciana",
+  "tv": [
+   "À Punt",
+   "https://apuntmedia.es/"
+  ],
+  "capitales": [
+   {
+    "n": "Alicante",
+    "c": "03014"
+   },
+   {
+    "n": "Castellón de la Plana",
+    "c": "12040"
+   },
+   {
+    "n": "Valencia",
+    "c": "46250"
+   }
+  ]
+ },
+ {
+  "ccaa": "Extremadura",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Badajoz",
+    "c": "06015"
+   },
+   {
+    "n": "Cáceres",
+    "c": "10037"
+   }
+  ]
+ },
+ {
+  "ccaa": "Galicia",
+  "tv": [
+   "TVG",
+   "http://www.crtvg.es/"
+  ],
+  "capitales": [
+   {
+    "n": "A Coruña",
+    "c": "15030"
+   },
+   {
+    "n": "Lugo",
+    "c": "27028"
+   },
+   {
+    "n": "Ourense",
+    "c": "32054"
+   },
+   {
+    "n": "Pontevedra",
+    "c": "36038"
+   }
+  ]
+ },
+ {
+  "ccaa": "Comunidad de Madrid",
+  "tv": [
+   "Telemadrid",
+   "http://www.telemadrid.es/"
+  ],
+  "capitales": [
+   {
+    "n": "Madrid",
+    "c": "28079"
+   }
+  ]
+ },
+ {
+  "ccaa": "Región de Murcia",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Murcia",
+    "c": "30030"
+   }
+  ]
+ },
+ {
+  "ccaa": "Navarra",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Pamplona",
+    "c": "31201"
+   }
+  ]
+ },
+ {
+  "ccaa": "País Vasco",
+  "tv": [
+   "EITB",
+   "https://www.eitb.eus/"
+  ],
+  "capitales": [
+   {
+    "n": "Bilbao",
+    "c": "48020"
+   },
+   {
+    "n": "San Sebastián",
+    "c": "20069"
+   },
+   {
+    "n": "Vitoria-Gasteiz",
+    "c": "01059"
+   }
+  ]
+ },
+ {
+  "ccaa": "La Rioja",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Logroño",
+    "c": "26089"
+   }
+  ]
+ },
+ {
+  "ccaa": "Ceuta y Melilla",
+  "tv": null,
+  "capitales": [
+   {
+    "n": "Ceuta",
+    "c": "51001"
+   },
+   {
+    "n": "Melilla",
+    "c": "52001"
+   }
+  ]
+ }
+]

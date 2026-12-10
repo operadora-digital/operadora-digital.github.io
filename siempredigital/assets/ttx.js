@@ -17,6 +17,8 @@ s.addEventListener('click',function(e){
  var a=e.target.closest('a[href^="#p"]');if(a){e.preventDefault();go(a.getAttribute('href').slice(2));}
 });
 if(inp){inp.addEventListener('input',function(){var v=inp.value.replace(/\D/g,'');inp.value=v;if(v.length===3)go(v);});}
+window.ttxAdd=function(el){s.querySelector('.ttx-screen').appendChild(el);pages.push(el);nums.push(+el.getAttribute('data-p'));el.hidden=true;};
+window.ttxGo=go;
 go(100);
 })();
 (function(){
