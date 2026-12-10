@@ -35,22 +35,20 @@
     if(!window.ttxAdd)return;
     var fecha='';
     if(tiempo&&tiempo.actualizado){var d=new Date(tiempo.actualizado);if(!isNaN(d))fecha=d.toLocaleDateString('es-ES',{day:'2-digit',month:'2-digit'})+' '+d.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});}
-    var ix=document.createElement('div');ix.className='ttx-p';ix.setAttribute('data-p','200');
-    ix.appendChild(linea('w','P200 EL TIEMPO'));ix.appendChild(linea('c','SIEMPRE DIGITAL TEXTO'));ix.appendChild(linea('w',''));
+    var ix=document.createElement('div');ix.className='ttx-p';ix.setAttribute('data-p','200');ix.setAttribute('data-t','EL TIEMPO');ix.setAttribute('data-th','g');
     ix.appendChild(linea('y','Elige tu comunidad:'));
-    grupos.forEach(function(g,i){var l=document.createElement('a');l.className='l w';l.href='#p'+(201+i);l.textContent=(201+i)+' '+g.ccaa;ix.appendChild(l);});
-    ix.appendChild(linea('w',''));ix.appendChild(linea('c','Fuente: AEMET'));
+    grupos.forEach(function(g,i){var l=document.createElement('a');l.className='l w';l.href='#p'+(201+i);var nm=g.ccaa;var num=String(201+i);l.textContent=nm+new Array(Math.max(2,40-nm.length-3)).join('.')+num;ix.appendChild(l);});
+    ix.appendChild(linea('c','Fuente: AEMET'));
     window.ttxAdd(ix);
     grupos.forEach(function(g,i){
-      var pg=document.createElement('div');pg.className='ttx-p';pg.setAttribute('data-p',String(201+i));
-      pg.appendChild(linea('w','P'+(201+i)+' '+g.ccaa.toUpperCase()));pg.appendChild(linea('c','TIEMPO · MIN/MAX HOY'));pg.appendChild(linea('w',''));
+      var pg=document.createElement('div');pg.className='ttx-p';pg.setAttribute('data-p',String(201+i));pg.setAttribute('data-t','TIEMPO '+g.ccaa);pg.setAttribute('data-th','g');
       g.capitales.forEach(function(c){
         var d=tiempo&&tiempo.capitales&&tiempo.capitales[c.c],x=d&&d.dias&&d.dias[0];
-        if(x){pg.appendChild(linea('y',pad(c.n,22)+' '+(x.tmin!=null?x.tmin:'–')+'°/'+(x.tmax!=null?x.tmax:'–')+'°'));pg.appendChild(linea('w','  '+pad(x.cielo||'',28)));}
+        if(x){pg.appendChild(linea('y',pad(c.n,28)+' '+(x.tmin!=null?x.tmin:'–')+'°/'+(x.tmax!=null?x.tmax:'–')+'°'));pg.appendChild(linea('w','  '+pad(x.cielo||'',30)));}
         else{pg.appendChild(linea('y',pad(c.n,22)));pg.appendChild(linea('w','  Sin datos'));}
       });
-      pg.appendChild(linea('w',''));pg.appendChild(linea('c','Fuente: AEMET'+(fecha?' · '+fecha:'')));
-      var back=document.createElement('a');back.className='l w';back.href='#p200';back.textContent='200 Volver a comunidades';pg.appendChild(back);
+      pg.appendChild(linea('c','Fuente: AEMET'+(fecha?' · '+fecha:'')));
+      var back=document.createElement('a');back.className='l w';back.href='#p200';back.textContent='Volver a comunidades'+new Array(18).join('.')+'200';pg.appendChild(back);
       window.ttxAdd(pg);
     });
   }
