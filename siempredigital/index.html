@@ -153,17 +153,19 @@
 
 <section class="post" id="tiempo">
 <h2>El tiempo y las noticias de tu zona</h2>
-<p>Elige dónde vives y te mostramos el tiempo de los próximos días y un enlace a la televisión pública de tu comunidad. La elección se guarda solo en tu móvil u ordenador, sin cookies ni envío de datos.</p>
+<p>Elige tu provincia y, si quieres, tu municipio: te mostramos el tiempo de los próximos días y un enlace a la televisión pública de tu comunidad. La elección se guarda solo en tu móvil u ordenador, sin cookies ni envío de datos.</p>
 <div class="zona">
 <label for="zona-sel">¿Dónde vives?</label>
 <select id="zona-sel"><option value="">Elige tu provincia…</option></select>
+<label for="zona-mun" id="zona-mun-l" hidden>¿Y tu pueblo o ciudad?</label>
+<select id="zona-mun" hidden><option value="">Elige tu municipio…</option></select>
 </div>
 <div id="zona-res" aria-live="polite" hidden>
 <div class="tiempo-dias" id="zona-dias"></div>
 <p class="peq" id="zona-nota"></p>
 <p class="zona-links" id="zona-links"></p>
 </div>
-<p class="peq">Predicción para la capital de cada provincia. Información elaborada por la Agencia Estatal de Meteorología (AEMET), que es su autora. Para tu pueblo y los avisos oficiales, consulta <a href="https://www.aemet.es/es/eltiempo/prediccion/municipios">aemet.es</a>.</p>
+<p class="peq">Si todavía no tenemos la predicción de tu municipio, te enseñamos la de la capital de la provincia, indicándolo. Información elaborada por la Agencia Estatal de Meteorología (AEMET), que es su autora. Para tu pueblo y los avisos oficiales, consulta <a href="https://www.aemet.es/es/eltiempo/prediccion/municipios">aemet.es</a>.</p>
 <p class="btn-fila"><a class="btn sec" href="#novedades" data-ttx="200">Ver el tiempo en nuestro teletexto (página 200)</a></p>
 </section>
 
