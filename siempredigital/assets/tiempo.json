@@ -1,0 +1,1358 @@
+{
+ "actualizado": "2026-12-10T18:44+00:00",
+ "fuente": "AEMET",
+ "capitales": {
+  "04013": {
+   "nombre": "Almería",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 10,
+     "tmax": 18,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 10,
+     "tmax": 19,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 11,
+     "tmax": 20,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "11012": {
+   "nombre": "Cádiz",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 10,
+     "tmax": 18,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 9,
+     "tmax": 16,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 10,
+     "tmax": 16,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "14021": {
+   "nombre": "Córdoba",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 2,
+     "tmax": 17,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 1,
+     "tmax": 16,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 2,
+     "tmax": 17,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "18087": {
+   "nombre": "Granada",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 1,
+     "tmax": 16,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 4,
+     "tmax": 17,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 4,
+     "tmax": 16,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "21041": {
+   "nombre": "Huelva",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 6,
+     "tmax": 19,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 4,
+     "tmax": 17,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 4,
+     "tmax": 17,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "23050": {
+   "nombre": "Jaén",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 6,
+     "tmax": 14,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 7,
+     "tmax": 15,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 6,
+     "tmax": 15,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "29067": {
+   "nombre": "Málaga",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 8,
+     "tmax": 19,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 7,
+     "tmax": 21,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 8,
+     "tmax": 21,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "41091": {
+   "nombre": "Sevilla",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 5,
+     "tmax": 18,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 4,
+     "tmax": 17,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 4,
+     "tmax": 16,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "22125": {
+   "nombre": "Huesca",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 1,
+     "tmax": 10,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 6,
+     "tmax": 12,
+     "cielo": "Poco nuboso",
+     "lluvia": 5
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 2,
+     "tmax": 12,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "44216": {
+   "nombre": "Teruel",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": -3,
+     "tmax": 13,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": -3,
+     "tmax": 11,
+     "cielo": "Cubierto",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 0,
+     "tmax": 12,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "50297": {
+   "nombre": "Zaragoza",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 5,
+     "tmax": 14,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 7,
+     "tmax": 15,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 8,
+     "tmax": 15,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "33044": {
+   "nombre": "Oviedo",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 3,
+     "tmax": 12,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 4,
+     "tmax": 15,
+     "cielo": "Cubierto con lluvia",
+     "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 5,
+     "tmax": 15,
+     "cielo": "Intervalos nubosos",
+     "lluvia": 15
+    }
+   ]
+  },
+  "07040": {
+   "nombre": "Palma",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 3,
+     "tmax": 18,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 6,
+     "tmax": 17,
+     "cielo": "Intervalos nubosos",
+     "lluvia": 10
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 5,
+     "tmax": 17,
+     "cielo": "Intervalos nubosos con lluvia escasa",
+     "lluvia": 75
+    }
+   ]
+  },
+  "35016": {
+   "nombre": "Las Palmas de Gran Canaria",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 19,
+     "tmax": 23,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 19,
+     "tmax": 24,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 20,
+     "tmax": 25,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "38038": {
+   "nombre": "Santa Cruz de Tenerife",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 19,
+     "tmax": 23,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 19,
+     "tmax": 24,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 19,
+     "tmax": 25,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "39075": {
+   "nombre": "Santander",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 8,
+     "tmax": 14,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 12,
+     "tmax": 15,
+     "cielo": "Cubierto con lluvia",
+     "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 10,
+     "tmax": 15,
+     "cielo": "Nuboso con lluvia",
+     "lluvia": 100
+    }
+   ]
+  },
+  "09059": {
+   "nombre": "Burgos",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 1,
+     "tmax": 10,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 1,
+     "tmax": 8,
+     "cielo": "Cubierto",
+     "lluvia": 5
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 3,
+     "tmax": 10,
+     "cielo": "Muy nuboso",
+     "lluvia": 25
+    }
+   ]
+  },
+  "24089": {
+   "nombre": "León",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": -2,
+     "tmax": 9,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": -1,
+     "tmax": 12,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 1,
+     "tmax": 8,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "34120": {
+   "nombre": "Palencia",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 1,
+     "tmax": 8,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 0,
+     "tmax": 7,
+     "cielo": "Cubierto",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 1,
+     "tmax": 6,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "37274": {
+   "nombre": "Salamanca",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": -1,
+     "tmax": 6,
+     "cielo": "Cubierto",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": -3,
+     "tmax": 7,
+     "cielo": "Cubierto",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": -2,
+     "tmax": 8,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "40194": {
+   "nombre": "Segovia",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": -1,
+     "tmax": 8,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 0,
+     "tmax": 7,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 0,
+     "tmax": 7,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "42173": {
+   "nombre": "Soria",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": -3,
+     "tmax": 12,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": -2,
+     "tmax": 10,
+     "cielo": "Cubierto",
+     "lluvia": 20
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 0,
+     "tmax": 11,
+     "cielo": "Intervalos nubosos",
+     "lluvia": 25
+    }
+   ]
+  },
+  "47186": {
+   "nombre": "Valladolid",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 1,
+     "tmax": 7,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 0,
+     "tmax": 7,
+     "cielo": "Cubierto",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 1,
+     "tmax": 6,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "49275": {
+   "nombre": "Zamora",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 0,
+     "tmax": 7,
+     "cielo": "Cubierto",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 0,
+     "tmax": 10,
+     "cielo": "Cubierto",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 1,
+     "tmax": 6,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "05019": {
+   "nombre": "Ávila",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": -2,
+     "tmax": 11,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": -1,
+     "tmax": 10,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": -3,
+     "tmax": 9,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "02003": {
+   "nombre": "Albacete",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": -3,
+     "tmax": 12,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 0,
+     "tmax": 13,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 3,
+     "tmax": 13,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "13034": {
+   "nombre": "Ciudad Real",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": -1,
+     "tmax": 11,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": -1,
+     "tmax": 11,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 1,
+     "tmax": 12,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "16078": {
+   "nombre": "Cuenca",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": -3,
+     "tmax": 15,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 1,
+     "tmax": 13,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 2,
+     "tmax": 13,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "19130": {
+   "nombre": "Guadalajara",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 1,
+     "tmax": 14,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 1,
+     "tmax": 13,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 3,
+     "tmax": 13,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "45168": {
+   "nombre": "Toledo",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": -2,
+     "tmax": 12,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": -1,
+     "tmax": 12,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 2,
+     "tmax": 13,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "08019": {
+   "nombre": "Barcelona",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 8,
+     "tmax": 15,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 9,
+     "tmax": 16,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 10,
+     "tmax": 16,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "17079": {
+   "nombre": "Girona",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 2,
+     "tmax": 16,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 6,
+     "tmax": 17,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 5,
+     "tmax": 16,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "25120": {
+   "nombre": "Lleida",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 0,
+     "tmax": 9,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 1,
+     "tmax": 15,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 2,
+     "tmax": 11,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "43148": {
+   "nombre": "Tarragona",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 6,
+     "tmax": 16,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 8,
+     "tmax": 19,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 7,
+     "tmax": 17,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "03014": {
+   "nombre": "Alicante",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 8,
+     "tmax": 18,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 9,
+     "tmax": 19,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 8,
+     "tmax": 19,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "12040": {
+   "nombre": "Castellón de la Plana",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 6,
+     "tmax": 15,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 7,
+     "tmax": 19,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 9,
+     "tmax": 17,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "46250": {
+   "nombre": "Valencia",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 5,
+     "tmax": 17,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 6,
+     "tmax": 19,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 7,
+     "tmax": 18,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "06015": {
+   "nombre": "Badajoz",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 2,
+     "tmax": 14,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 2,
+     "tmax": 12,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 2,
+     "tmax": 13,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "10037": {
+   "nombre": "Cáceres",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 2,
+     "tmax": 12,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 2,
+     "tmax": 11,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 1,
+     "tmax": 13,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "15030": {
+   "nombre": "A Coruña",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 5,
+     "tmax": 15,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 8,
+     "tmax": 16,
+     "cielo": "Cubierto con lluvia",
+     "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 9,
+     "tmax": 15,
+     "cielo": "Nuboso",
+     "lluvia": 20
+    }
+   ]
+  },
+  "27028": {
+   "nombre": "Lugo",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 1,
+     "tmax": 8,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 4,
+     "tmax": 9,
+     "cielo": "Cubierto con lluvia escasa",
+     "lluvia": 65
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 6,
+     "tmax": 10,
+     "cielo": "Cubierto",
+     "lluvia": 0
+    }
+   ]
+  },
+  "32054": {
+   "nombre": "Ourense",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 1,
+     "tmax": 12,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 3,
+     "tmax": 14,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 4,
+     "tmax": 13,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "36038": {
+   "nombre": "Pontevedra",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 2,
+     "tmax": 13,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 6,
+     "tmax": 16,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 6,
+     "tmax": 15,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "28079": {
+   "nombre": "Madrid",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 3,
+     "tmax": 12,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 2,
+     "tmax": 12,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 2,
+     "tmax": 12,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "30030": {
+   "nombre": "Murcia",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 5,
+     "tmax": 18,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 7,
+     "tmax": 20,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 8,
+     "tmax": 19,
+     "cielo": "Despejado",
+     "lluvia": 0
+    }
+   ]
+  },
+  "31201": {
+   "nombre": "Pamplona",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 4,
+     "tmax": 11,
+     "cielo": "Nuboso con lluvia escasa",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 6,
+     "tmax": 11,
+     "cielo": "Cubierto con lluvia",
+     "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 4,
+     "tmax": 12,
+     "cielo": "Intervalos nubosos con lluvia escasa",
+     "lluvia": 80
+    }
+   ]
+  },
+  "48020": {
+   "nombre": "Bilbao",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 8,
+     "tmax": 15,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 8,
+     "tmax": 14,
+     "cielo": "Cubierto con lluvia",
+     "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 10,
+     "tmax": 15,
+     "cielo": "Muy nuboso con lluvia",
+     "lluvia": 100
+    }
+   ]
+  },
+  "20069": {
+   "nombre": "San Sebastián",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 9,
+     "tmax": 14,
+     "cielo": "Cubierto con lluvia escasa",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 11,
+     "tmax": 14,
+     "cielo": "Cubierto con lluvia",
+     "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 9,
+     "tmax": 15,
+     "cielo": "Intervalos nubosos con lluvia",
+     "lluvia": 100
+    }
+   ]
+  },
+  "01059": {
+   "nombre": "Vitoria-Gasteiz",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 5,
+     "tmax": 11,
+     "cielo": "Nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 4,
+     "tmax": 10,
+     "cielo": "Cubierto con lluvia",
+     "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 6,
+     "tmax": 11,
+     "cielo": "Cubierto con lluvia",
+     "lluvia": 100
+    }
+   ]
+  },
+  "26089": {
+   "nombre": "Logroño",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 4,
+     "tmax": 11,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 3,
+     "tmax": 12,
+     "cielo": "Cubierto con lluvia escasa",
+     "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 8,
+     "tmax": 13,
+     "cielo": "Muy nuboso con lluvia escasa",
+     "lluvia": 85
+    }
+   ]
+  },
+  "51001": {
+   "nombre": "Ceuta",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 14,
+     "tmax": 18,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 12,
+     "tmax": 18,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 14,
+     "tmax": 19,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  },
+  "52001": {
+   "nombre": "Melilla",
+   "dias": [
+    {
+     "fecha": "2026-12-10",
+     "tmin": 10,
+     "tmax": 18,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-11",
+     "tmin": 11,
+     "tmax": 19,
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-12",
+     "tmin": 13,
+     "tmax": 19,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    }
+   ]
+  }
+ }
+}

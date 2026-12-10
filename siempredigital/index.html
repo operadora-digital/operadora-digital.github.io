@@ -4,115 +4,207 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><!-- BORRADOR: quitar al lanzar -->
-<title>Contenido digital útil para tu municipio · Siempre Digital</title>
-<meta name="description" content="Vídeos y guías con fuentes oficiales sobre móvil y estafas, difundidos en YouTube, Facebook e Instagram para ayuntamientos.">
+<title>Siempre Digital · Vídeos y guías para usar el móvil con seguridad</title>
+<meta name="description" content="Siempre Digital convierte los avisos oficiales sobre estafas y uso del móvil en vídeos y guías cortas, para vecinos y para ayuntamientos.">
 <!-- canonical: pendiente de fijar al publicar -->
-<link rel="stylesheet" href="assets/estilo.css">
+<link rel="stylesheet" href="assets/fb.css">
 <script src="assets/ttx.js" defer></script>
+<script src="assets/tiempo.js" defer></script>
 </head>
-<body>
-<header class="top"><div class="wrap">
-<a class="marca" href="index.html">Siempre Digital</a>
-<p class="lema">Tu móvil, sin que te la líen</p>
+<body id="inicio">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></symbol>
+<symbol id="i-build" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9 21v-5h6v5"/><path d="M9 12h.01M15 12h.01"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v5"/><path d="M12 16h.01"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M15.5 14.3c3 0 5.5 2 5.5 5.2"/></symbol>
+<symbol id="i-text" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+</svg>
+
+<header class="bar"><div class="bar-in">
+<a class="logo" href="#inicio" aria-label="Siempre Digital, ir al inicio"><span class="logo-dot" aria-hidden="true">SD</span><span>Siempre Digital</span></a>
+<nav class="tabs" aria-label="Menú principal">
+<a href="#inicio"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg><span>Inicio</span></a>
+<a href="#ayuntamientos"><svg class="i" aria-hidden="true"><use href="#i-build"/></svg><span>Ayuntamientos</span></a>
+<a href="#guias"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg><span>Guías</span></a>
+<a href="#familia"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>En familia</span></a>
+<a href="#contacto"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span>Contacto</span></a>
+</nav>
+<a class="btn-top" href="#contacto">Hablar con nosotros</a>
 </div></header>
-<main class="wrap">
 
-<section class="hero">
-<div class="hero-txt">
-<p class="etiqueta">Para ayuntamientos y entidades locales</p>
-<h1>Tus vecinos usan el móvil a diario. Ayúdales a usarlo sin que los engañen.</h1>
-<p class="lead">Producimos vídeos y guías cortas con fuentes oficiales y las difundimos en YouTube, Facebook e Instagram, con el nombre y el tono de tu ayuntamiento.</p>
-<p><a class="btn" href="#contacto">Hablar con nosotros</a> <a class="btn sec" href="#muestras">Ver muestras</a></p>
+<div class="pagina">
+
+<nav class="menu" aria-label="Secciones de la página">
+<a href="#empieza"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-info"/></svg></span>Empieza aquí</a>
+<a href="#que-hacemos"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-video"/></svg></span>Qué hacemos</a>
+<a href="#ayuntamientos"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-build"/></svg></span>Para ayuntamientos</a>
+<a href="#guias"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span>Guías y tests</a>
+<a href="#familia"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span>Comparte más tiempo con los tuyos</a>
+<a href="#tiempo"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span>El tiempo en tu zona</a>
+<a href="#novedades"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-text"/></svg></span>Novedades</a>
+<a href="#contacto"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span>Contacto</a>
+</nav>
+
+<main class="feed">
+
+<section class="portada" aria-label="Bienvenida">
+<div class="cover">
+<video id="clip" muted loop playsinline preload="metadata" poster="assets/poster.jpg" aria-label="Una mujer de pelo canoso y su nieto se ríen mirando un móvil en el salón. Vídeo creado con IA, sin sonido."><source src="assets/juntos.mp4" type="video/mp4"></video>
+<button type="button" id="clip-btn" class="cover-btn">Pausar</button>
+<div class="cover-txt"><span class="et">Bienvenido</span><h1>Vídeos y guías para usar el móvil con seguridad</h1></div>
 </div>
-<img class="hero-img" src="assets/hero.jpg" width="1344" height="756" alt="Una mujer de pelo canoso y su nieto sonríen mirando juntos un móvil en el salón de casa. Imagen creada con IA.">
+<div class="perfil">
+<span class="logo-dot" aria-hidden="true">SD</span>
+<div><h2>Siempre Digital</h2><p>Un proyecto de Operadora Digital</p></div>
+</div>
+<div class="perfil-btn">
+<a class="btn" href="#ayuntamientos">Soy de un ayuntamiento</a>
+<a class="btn sec" href="#guias">Soy vecino o vecina</a>
+</div>
 </section>
 
-<section class="bloque" id="teletexto">
-<h2>Siempre Digital Texto</h2>
-<p>Un teletexto como el de la tele, con lo último que publicamos. Se actualiza cuando sale algo nuevo (última revisión: 10/12/2026).</p>
-<div class="ttx" aria-label="Teletexto de Siempre Digital">
-<div class="ttx-screen"><div class="ttx-p" data-p="100" hidden><span class="l w">P100 PORTADA</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><span class="l y">Avisos y novedades para que</span><span class="l y">nadie te líe con el móvil.</span><span class="l w"></span><a class="l w" href="#p110">110 Novedades</a><a class="l w" href="#p120">120 Alertas de estafas</a><a class="l w" href="#p130">130 Guías y tests</a><a class="l w" href="#p140">140 Para la familia</a><a class="l w" href="#p150">150 Dónde seguirnos</a><span class="l w"></span><span class="l c">Escribe un número de 3 cifras</span><span class="l c">o usa los botones de colores.</span></div><div class="ttx-p" data-p="110" hidden><span class="l w">P110 NOVEDADES</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><span class="l g">10 DIC 2026</span><span class="l w">Guía: SMS falso de Correos</span><span class="l w">sobre un paquete, con el</span><span class="l w">mensaje señalado punto por</span><span class="l w">punto (130).</span><span class="l w"></span><span class="l w">Test: «Mi hijo me escribe</span><span class="l w">desde un número nuevo». Cuatro</span><span class="l w">situaciones (130).</span><span class="l w"></span><span class="l w">Para la familia: una palabra</span><span class="l w">clave en casa (140).</span><span class="l w"></span><span class="l y">Canal de YouTube: Siempre</span><span class="l y">Digital (150).</span></div><div class="ttx-p" data-p="120" hidden><span class="l w">P120 ALERTAS</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><span class="l r">ALERTA</span><span class="l w">Mensajes de «hijo/a con móvil</span><span class="l w">nuevo» que piden dinero: llama</span><span class="l w">al número de siempre antes de</span><span class="l w">pagar nada (fuente: INCIBE).</span><span class="l w"></span><span class="l r">ALERTA</span><span class="l w">SMS sobre paquetes de Correos</span><span class="l w">con enlace: no pulses el</span><span class="l w">enlace.</span><span class="l w"></span><span class="l y">Si ya has caído: 017, gratis y</span><span class="l y">confidencial.</span></div><div class="ttx-p" data-p="130" hidden><span class="l w">P130 GUÍAS Y TESTS</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><a class="l w" href="estafas/sms-correos-paquete/index.html">131 SMS de Correos (ejemplo)</a><a class="l w" href="estafas/hijo-otro-numero/index.html">132 Test: hijo, número nuevo</a><span class="l w"></span><span class="l c">Más guías en preparación:</span><span class="l c">trámites, móvil, facturas y</span><span class="l c">contratos.</span></div><div class="ttx-p" data-p="140" hidden><span class="l w">P140 PARA LA FAMILIA</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><span class="l w">Tres acuerdos en casa: una</span><span class="l w">palabra clave, llamar siempre</span><span class="l w">al número de siempre y cuidar</span><span class="l w">lo que se publica.</span><span class="l w"></span><a class="l w" href="para-la-familia/index.html">Leer la página completa</a></div><div class="ttx-p" data-p="150" hidden><span class="l w">P150 DÓNDE SEGUIRNOS</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><a class="l w" href="https://www.youtube.com/@SiempreDigital">YouTube: Siempre Digital</a><span class="l w">Facebook: próximamente</span><span class="l w">Instagram: próximamente</span><span class="l w"></span><span class="l c">Contacto: pendiente de</span><span class="l c">indicar.</span></div></div>
-<form class="ttx-ctl" onsubmit="return false"><label for="ttx-n">Página</label><input id="ttx-n" inputmode="numeric" maxlength="3" placeholder="100" autocomplete="off"><button type="button" data-go="100">Portada</button></form>
-<div class="ttx-fast"><button type="button" class="r" data-go="110">110 Novedades</button><button type="button" class="g" data-go="120">120 Alertas</button><button type="button" class="y" data-go="130">130 Guías</button><button type="button" class="c" data-go="140">140 Familia</button></div>
-</div>
-<p class="peq">Inspirado en el teletexto de la televisión. No es el servicio de ninguna cadena.</p>
+<section class="post empieza" id="empieza">
+<h2><svg class="i" aria-hidden="true"><use href="#i-info"/></svg>Empieza aquí</h2>
+<ul class="puntos">
+<li><span class="punto-ic"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span><div><h3>Quiénes somos</h3><p>Siempre Digital es un proyecto de Operadora Digital. Explicamos el móvil de todos los días de forma clara, con datos de fuentes oficiales y sin publicidad. Usamos inteligencia artificial para producir y lo decimos siempre.</p></div></li>
+<li><span class="punto-ic"><svg class="i" aria-hidden="true"><use href="#i-video"/></svg></span><div><h3>Qué hacemos</h3><p>Convertimos los avisos oficiales sobre estafas y uso del móvil en vídeos cortos y guías que se ven, se entienden y se comparten por WhatsApp.</p></div></li>
+<li><span class="punto-ic"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><div><h3>Cómo moverte por la página</h3><p>El menú está siempre a la vista: arriba en el ordenador, abajo en el móvil. Si trabajas en un ayuntamiento, entra en <a href="#ayuntamientos">Para ayuntamientos</a>. Si eres vecino o vecina, empieza por las <a href="#guias">guías</a>.</p></div></li>
+</ul>
 </section>
 
+<section class="post" id="que-hacemos">
+<h2>Qué hacemos, en tres piezas</h2>
+<ul class="items">
+<li><span class="punto-ic"><svg class="i" aria-hidden="true"><use href="#i-video"/></svg></span><div><h3>Vídeos cortos</h3><p>Un mensaje y un solo paso por vídeo, en formato vertical, para YouTube, Facebook e Instagram.</p></div></li>
+<li><span class="punto-ic"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><div><h3>Guías con ejemplos</h3><p>Mensajes falsos señalados punto por punto y tests de «¿qué harías tú?». Cada dato lleva su fuente y su fecha de revisión.</p></div></li>
+<li><span class="punto-ic"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span><div><h3>Material para la familia</h3><p>Qué acordar en casa para comprobar quién escribe, sin sermones.</p></div></li>
+</ul>
+</section>
 
-<section class="bloque" id="pueblos">
-<h2>Para vecinos de cualquier pueblo</h2>
-<p>La Mancha, Andalucía, el norte, Cataluña, la sierra de Madrid: cada sitio tiene su forma de hablar y de vivir, y las piezas se hacen para que cada vecino se reconozca. Las imágenes son ilustraciones creadas con IA, con personas inventadas.</p>
-<div class="galeria">
+<section class="post" id="ayuntamientos">
+<h2>Para ayuntamientos y entidades locales</h2>
+<p>Las estafas por SMS, WhatsApp y llamada llegan a todos los vecinos. Los avisos oficiales existen (INCIBE tiene la <strong>línea gratuita 017</strong>), pero no siempre llegan en un formato que se vea, se entienda y se comparta. Nosotros lo producimos y lo difundimos con el nombre y el tono de tu ayuntamiento.</p>
+<h3 style="margin-top:14px">Qué recibe el ayuntamiento</h3>
+<ul class="items">
+<li><span class="punto-ic"><svg class="i" aria-hidden="true"><use href="#i-video"/></svg></span><div><h3>Piezas breves en vídeo vertical</h3><p>Cada una con un solo mensaje.</p></div></li>
+<li><span class="punto-ic"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><div><h3>Guías web</h3><p>Con ejemplos anotados y tests.</p></div></li>
+<li><span class="punto-ic"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span><div><h3>Material para la familia</h3><p>Para compartir por WhatsApp.</p></div></li>
+<li><span class="punto-ic"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3>Temas a medida</h3><p>Estafas, trámites electrónicos, uso del móvil, fotos y recuerdos, facturas y contratos.</p></div></li>
+</ul>
+<h3 style="margin-top:16px">Cómo trabajamos</h3>
+<ol class="pasos">
+<li><strong>Fuentes oficiales.</strong> Cada dato se comprueba en INCIBE, Policía, Banco de España u organismo competente, con fecha y enlace.</li>
+<li><strong>Nada inventado.</strong> Los mensajes de ejemplo se marcan como «EJEMPLO»; no hay testimonios ni casos falsos.</li>
+<li><strong>IA declarada.</strong> Voz sintética e imágenes creadas con IA, y lo decimos en cada pieza.</li>
+<li><strong>Sin publicidad ni rastreo.</strong> Sin cookies de terceros y sin pedir datos personales.</li>
+</ol>
+<div class="honesto"><h3>Dónde estamos hoy</h3>
+<p>Somos un proyecto que acaba de empezar. No presumimos de cifras de audiencia que aún no tenemos: las publicaremos aquí, reales y con fecha, cuando existan. Por eso proponemos un <strong>piloto corto y medible</strong>, con los objetivos acordados de antemano.</p></div>
+<div class="fila-btn"><a class="btn" href="#contacto">Hablar con nosotros</a><a class="btn sec" href="#guias">Ver muestras reales</a></div>
+</section>
+
+<section class="post" id="guias">
+<h2>Guías y tests</h2>
+<p>Estas ya están hechas y se pueden abrir ahora mismo.</p>
+<div class="guias">
+<article class="guia alerta"><div class="guia-top"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Ejemplo anotado</div><div class="guia-cuerpo"><h3>Me ha llegado un SMS de Correos sobre un paquete</h3><p>Un mensaje falso señalado punto por punto y qué hacer en cada caso.</p><a class="btn chico" href="estafas/sms-correos-paquete/index.html">Ver el ejemplo</a></div></article>
+<article class="guia"><div class="guia-top"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Test de 4 preguntas</div><div class="guia-cuerpo"><h3>Mi hijo me escribe desde un número nuevo</h3><p>Cuatro situaciones, tú eliges. No guardamos tus respuestas.</p><a class="btn chico" href="estafas/hijo-otro-numero/index.html">Hacer el test</a></div></article>
+<article class="guia"><div class="guia-top"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg>Para la familia</div><div class="guia-cuerpo"><h3>Una palabra clave en casa</h3><p>Qué acordar con los tuyos, sin sermones.</p><a class="btn chico sec" href="para-la-familia/index.html">Leer</a></div></article>
+</div>
+<h3 style="margin-top:18px">En preparación</h3>
+<ul class="prox">
+<li>Pedir cita médica por internet<span class="etiq">Próximamente</span></li>
+<li>Guardar una receta que ves en Facebook<span class="etiq">Próximamente</span></li>
+<li>Darte de baja de un servicio<span class="etiq">Próximamente</span></li>
+</ul>
+</section>
+
+<section class="post" id="familia">
+<h2>Comparte más tiempo con los tuyos</h2>
+<p>Muchas familias comparten el móvil: se ven vídeos juntos, se mandan fotos, se escriben a diario. Aquí iremos publicando guías para aprender a usar juntos las aplicaciones que ya conocen.</p>
+<ul class="apps">
+<li><b>YouTube</b><span class="etiq">En preparación</span></li>
+<li><b>Facebook</b><span class="etiq">En preparación</span></li>
+<li><b>Instagram</b><span class="etiq">En preparación</span></li>
+<li><b>WhatsApp</b><span class="etiq">En preparación</span></li>
+</ul>
+<div class="album">
+<figure><img src="assets/hero.jpg" width="1344" height="756" alt="Una mujer de pelo canoso y su nieto sonríen mirando juntos un móvil en el salón de casa." loading="lazy"><figcaption>En casa</figcaption></figure>
 <figure><img src="assets/lamancha.jpg" width="1344" height="756" alt="Una mujer de pelo canoso y su nieta miran un móvil en la plaza soportalada de un pueblo manchego." loading="lazy"><figcaption>La Mancha</figcaption></figure>
 <figure><img src="assets/andalucia.jpg" width="1344" height="756" alt="Un hombre con gorra y su nieto se ríen con un móvil en una calle encalada andaluza." loading="lazy"><figcaption>Andalucía</figcaption></figure>
 <figure><img src="assets/norte.jpg" width="1344" height="756" alt="Una mujer de pelo canoso y su nieto miran un móvil bajo un porche de piedra en una aldea del norte." loading="lazy"><figcaption>El norte</figcaption></figure>
 <figure><img src="assets/cataluna.jpg" width="1344" height="756" alt="Un hombre con boina y su nieta miran un móvil en la plaza de un pueblo catalán." loading="lazy"><figcaption>Cataluña</figcaption></figure>
 <figure><img src="assets/sierra-madrid.jpg" width="1344" height="756" alt="Una mujer de pelo canoso y su nieto miran un móvil en la terraza de un bar de la sierra de Madrid." loading="lazy"><figcaption>Sierra de Madrid</figcaption></figure>
 </div>
+<p class="peq">Imágenes creadas con IA, con personas inventadas.</p>
 </section>
 
-<section class="bloque" id="juntos">
-<h2>Que lo hagan juntos</h2>
-<p>Detrás de cada aviso hay una familia. Las piezas están pensadas para verse y comentarse en casa, entre generaciones.</p>
-<figure class="video"><video id="clip" muted loop playsinline preload="metadata" poster="assets/poster.jpg" aria-label="Una mujer de pelo canoso y su nieto se ríen mirando un móvil en el salón. Vídeo creado con IA, sin sonido."><source src="assets/juntos.mp4" type="video/mp4"></video>
-<figcaption>Vídeo creado con IA, con personas inventadas. <button type="button" id="clip-btn" class="pausa">Pausar</button></figcaption></figure>
-</section>
-
-<section class="bloque">
-<h2>El problema</h2>
-<p>Las estafas por SMS, WhatsApp y llamada llegan a todos los vecinos, y a los que menos ayuda tienen cerca les cuesta más reconocerlas. Los avisos oficiales existen (INCIBE tiene la <strong>línea gratuita 017</strong>), pero no siempre llegan a la gente en un formato que se vea, se entienda y se comparta.</p>
-<p>Es el consejo de siempre de un buen vecino: «antes de fiarte, comprueba». Lo convertimos en piezas breves, claras y compartibles por WhatsApp a partir de esos avisos.</p>
-</section>
-
-<section class="bloque" id="canales">
-<h2>Dónde publicamos</h2>
-<div class="rejilla">
-<article class="card"><h3>YouTube</h3><p>Vídeos cortos (Shorts) y guías en vídeo que se encuentran al buscar el problema.</p><a class="btn" href="https://www.youtube.com/@SiempreDigital" target="_blank" rel="noopener">Ver el canal</a></article>
-<article class="card"><h3>Facebook</h3><p>Reels y publicaciones donde ya está buena parte de los vecinos, con botón para compartir.</p><span class="pend">Enlace a la página: pendiente de publicar</span></article>
-<article class="card"><h3>Instagram</h3><p>Los mismos Reels, para llegar también a hijos y nietos.</p><span class="pend">Enlace al perfil: pendiente de publicar</span></article>
+<section class="post" id="tiempo">
+<h2>El tiempo y las noticias de tu zona</h2>
+<p>Elige dónde vives y te mostramos el tiempo de los próximos días y un enlace a la televisión pública de tu comunidad. La elección se guarda solo en tu móvil u ordenador, sin cookies ni envío de datos.</p>
+<div class="zona">
+<label for="zona-sel">¿Dónde vives?</label>
+<select id="zona-sel"><option value="">Elige tu provincia…</option></select>
 </div>
-</section>
-
-<section class="bloque">
-<h2>Qué recibe el ayuntamiento</h2>
-<ul class="lista">
-<li><strong>Piezas breves</strong> en vídeo vertical, cada una con un solo mensaje y un solo paso.</li>
-<li><strong>Guías web</strong> con ejemplos de mensajes falsos señalados punto por punto y tests de «¿qué harías tú?».</li>
-<li><strong>Material para la familia</strong>: qué acordar en casa para comprobar quién escribe.</li>
-<li><strong>Temas a medida</strong>: estafas, trámites electrónicos, uso del móvil, fotos y recuerdos, facturas y contratos.</li>
-</ul>
-</section>
-
-<section class="bloque" id="muestras">
-<h2>Muestras reales</h2>
-<p>Estas guías ya están hechas. Así trabajamos:</p>
-<div class="rejilla">
-<article class="card alerta"><p class="etiqueta">Ejemplo anotado</p><h3>SMS de Correos sobre un paquete</h3><p>Un mensaje falso señalado punto por punto y qué hacer en cada caso.</p><a class="btn" href="estafas/sms-correos-paquete/index.html">Ver el ejemplo</a></article>
-<article class="card"><p class="etiqueta">Test de 4 preguntas</p><h3>Mi hijo me escribe desde un número nuevo</h3><p>Cuatro situaciones, tú eliges. No guardamos tus respuestas.</p><a class="btn" href="estafas/hijo-otro-numero/index.html">Hacer el test</a></article>
-<article class="card"><p class="etiqueta">Para la familia</p><h3>Una palabra clave en casa</h3><p>Qué acordar con los tuyos, sin sermones.</p><a class="btn sec" href="para-la-familia/index.html">Leer</a></article>
+<div id="zona-res" aria-live="polite" hidden>
+<div class="tiempo-dias" id="zona-dias"></div>
+<p class="peq" id="zona-nota"></p>
+<p class="zona-links" id="zona-links"></p>
 </div>
+<p class="peq">Predicción para la capital de cada provincia. Información elaborada por la Agencia Estatal de Meteorología (AEMET), que es su autora. Para tu pueblo y los avisos oficiales, consulta <a href="https://www.aemet.es/es/eltiempo/prediccion/municipios">aemet.es</a>.</p>
+<p class="btn-fila"><a class="btn sec" href="#novedades" data-ttx="200">Ver el tiempo en nuestro teletexto (página 200)</a></p>
 </section>
 
-<section class="bloque">
-<h2>Cómo trabajamos</h2>
-<ol class="pasos">
-<li><strong>Fuentes oficiales.</strong> Cada dato se comprueba en INCIBE, Policía, Banco de España u organismo competente, con fecha de revisión y enlace.</li>
-<li><strong>Nada inventado.</strong> Los mensajes de ejemplo se marcan como «EJEMPLO»; no hay testimonios ni casos falsos.</li>
-<li><strong>IA declarada.</strong> Usamos voz sintética e imágenes creadas con IA y lo decimos en cada pieza.</li>
-<li><strong>Sin publicidad ni rastreo.</strong> La web no usa cookies de terceros ni pide datos personales.</li>
-</ol>
+<section class="post" id="novedades">
+<h2>Siempre Digital Texto</h2>
+<p>Un teletexto como el de la tele, con lo último que publicamos. Se actualiza cuando sale algo nuevo (última revisión: 10/12/2026).</p>
+<div class="ttx" aria-label="Teletexto de Siempre Digital">
+<div class="ttx-screen"><div class="ttx-p" data-p="100" hidden><span class="l w">P100 PORTADA</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><span class="l y">Avisos y novedades para usar</span><span class="l y">el móvil con seguridad.</span><span class="l w"></span><a class="l w" href="#p110">110 Novedades</a><a class="l w" href="#p120">120 Alertas de estafas</a><a class="l w" href="#p130">130 Guías y tests</a><a class="l w" href="#p140">140 Para la familia</a><a class="l w" href="#p150">150 Dónde seguirnos</a><a class="l w" href="#p200">200 El tiempo</a><span class="l w"></span><span class="l c">Escribe un número de 3 cifras</span><span class="l c">o usa los botones de colores.</span></div><div class="ttx-p" data-p="110" hidden><span class="l w">P110 NOVEDADES</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><span class="l g">10 DIC 2026</span><span class="l w">Guía: SMS falso de Correos</span><span class="l w">sobre un paquete, con el</span><span class="l w">mensaje señalado punto por</span><span class="l w">punto (130).</span><span class="l w"></span><span class="l w">Test: «Mi hijo me escribe</span><span class="l w">desde un número nuevo». Cuatro</span><span class="l w">situaciones (130).</span><span class="l w"></span><span class="l w">Para la familia: una palabra</span><span class="l w">clave en casa (140).</span><span class="l w"></span><span class="l y">Canal de YouTube: Siempre</span><span class="l y">Digital (150).</span></div><div class="ttx-p" data-p="120" hidden><span class="l w">P120 ALERTAS</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><span class="l r">ALERTA</span><span class="l w">Mensajes de «hijo/a con móvil</span><span class="l w">nuevo» que piden dinero: llama</span><span class="l w">al número de siempre antes de</span><span class="l w">pagar nada (fuente: INCIBE).</span><span class="l w"></span><span class="l r">ALERTA</span><span class="l w">SMS sobre paquetes de Correos</span><span class="l w">con enlace: no pulses el</span><span class="l w">enlace.</span><span class="l w"></span><span class="l y">Si ya has caído: 017, gratis y</span><span class="l y">confidencial.</span></div><div class="ttx-p" data-p="130" hidden><span class="l w">P130 GUÍAS Y TESTS</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><a class="l w" href="estafas/sms-correos-paquete/index.html">131 SMS de Correos (ejemplo)</a><a class="l w" href="estafas/hijo-otro-numero/index.html">132 Test: hijo, número nuevo</a><span class="l w"></span><span class="l c">Más guías en preparación:</span><span class="l c">trámites, móvil, facturas y</span><span class="l c">contratos.</span></div><div class="ttx-p" data-p="140" hidden><span class="l w">P140 PARA LA FAMILIA</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><span class="l w">Tres acuerdos en casa: una</span><span class="l w">palabra clave, llamar siempre</span><span class="l w">al número de siempre y cuidar</span><span class="l w">lo que se publica.</span><span class="l w"></span><a class="l w" href="para-la-familia/index.html">Leer la página completa</a></div><div class="ttx-p" data-p="150" hidden><span class="l w">P150 DÓNDE SEGUIRNOS</span><span class="l c">SIEMPRE DIGITAL TEXTO</span><span class="l w"></span><a class="l w" href="https://www.youtube.com/@SiempreDigital">YouTube: Siempre Digital</a><span class="l w">Facebook: próximamente</span><span class="l w">Instagram: próximamente</span><span class="l w"></span><span class="l c">Contacto: en la sección</span><span class="l c">Contacto de esta página.</span></div></div>
+<form class="ttx-ctl" onsubmit="return false"><label for="ttx-n">Página</label><input id="ttx-n" inputmode="numeric" maxlength="3" placeholder="100" autocomplete="off"><button type="button" data-go="100">Portada</button></form>
+<div class="ttx-fast"><button type="button" class="r" data-go="110">110 Novedades</button><button type="button" class="g" data-go="120">120 Alertas</button><button type="button" class="y" data-go="130">130 Guías</button><button type="button" class="c" data-go="140">140 Familia</button></div>
+</div>
+<p class="peq">Inspirado en el teletexto de la televisión. No es el servicio de ninguna cadena.</p>
 </section>
 
-<section class="bloque honesto">
-<h2>Dónde estamos hoy</h2>
-<p>Somos un proyecto que acaba de empezar. No presumimos de cifras de audiencia que aún no tenemos: las publicaremos aquí, reales y con fecha, a medida que existan. Por eso proponemos empezar con un <strong>piloto corto y medible</strong>, con los objetivos acordados de antemano.</p>
-</section>
-
-<section class="bloque" id="contacto">
+<section class="post" id="contacto">
 <h2>Contacto</h2>
-<p>[Correo de contacto del proyecto: pendiente de indicar]</p>
-<p class="peq">Operadora Digital es la titular de esta web; los datos completos constan en el <a href="legal/aviso-legal/index.html">aviso legal</a> (en preparación).</p>
+<p><a class="btn" href="mailto:iapararestaurantes.es@gmail.com">Escríbenos: iapararestaurantes.es@gmail.com</a></p>
+<p class="peq">Operadora Digital es la titular de esta web; los datos completos constan en el <a href="legal/aviso-legal/index.html">aviso legal</a>.</p>
 </section>
+
+<div class="aviso-estrecho">
+<section class="post">
+<h2>Dónde seguirnos</h2>
+<p><a class="lat-link" href="https://www.youtube.com/@SiempreDigital" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-video"/></svg>YouTube: Siempre Digital</a></p>
+<p class="peq">Facebook e Instagram: próximamente.</p>
+</section>
+<section class="post">
+<h2>¿Te han escrito algo raro?</h2>
+<p>Antes de pagar o pulsar nada, llama a la línea gratuita y confidencial de INCIBE: <a class="cuenta-tel" href="tel:017">017</a></p>
+</section>
+</div>
+
+</main>
+
+<aside class="lateral" aria-label="Enlaces útiles">
+<div class="caja"><h2>Dónde seguirnos</h2>
+<a class="lat-link" href="https://www.youtube.com/@SiempreDigital" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-video"/></svg>YouTube: Siempre Digital</a>
+<p class="peq">Facebook e Instagram: próximamente.</p></div>
+<div class="caja"><h2>¿Te han escrito algo raro?</h2>
+<p>Antes de pagar o pulsar nada, llama a la línea gratuita y confidencial de INCIBE:</p>
+<a class="cuenta-tel" href="tel:017">017</a></div>
+<div class="caja"><h2>Hablar con nosotros</h2>
+<a class="btn" href="#contacto">Contacto</a></div>
+</aside>
+
+</div>
 
 <footer class="pie">
 <ul>
@@ -123,8 +215,5 @@
 </ul>
 <p>Un proyecto de Operadora Digital. Información general; no sustituye el consejo de un profesional ni de la entidad oficial correspondiente.</p>
 </footer>
-</main>
-<nav class="bajo" aria-label="Principal"><a href="index.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span>Inicio</span></a><a href="estafas/index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg><span>Estafas</span></a><a href="para-la-familia/index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M15.5 14.3c3 0 5.5 2 5.5 5.2"/></svg><span>Para la familia</span></a></nav>
-
 </body>
 </html>
