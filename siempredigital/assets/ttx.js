@@ -19,3 +19,11 @@ s.addEventListener('click',function(e){
 if(inp){inp.addEventListener('input',function(){var v=inp.value.replace(/\D/g,'');inp.value=v;if(v.length===3)go(v);});}
 go(100);
 })();
+(function(){
+var v=document.getElementById('clip'),b=document.getElementById('clip-btn');if(!v||!b)return;
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function set(){b.textContent=v.paused?'Reproducir':'Pausar';}
+b.addEventListener('click',function(){if(v.paused){v.play();}else{v.pause();}set();});
+if(reduce){v.pause();}else{var p=v.play();if(p&&p.catch){p.catch(function(){});}}
+v.addEventListener('play',set);v.addEventListener('pause',set);set();
+})();
