@@ -24,4 +24,10 @@ jobs:
           git config user.name "tiempo-bot"
           git config user.email "tiempo-bot@users.noreply.github.com"
           git add siempredigital/assets/tiempo.json siempredigital/assets/tiempo-mun
-          git diff --cached --quiet || (git commit -m "Tiempo: actualización automática (AEMET)" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Tiempo: actualización automática (AEMET)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
