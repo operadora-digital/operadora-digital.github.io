@@ -181,3 +181,7 @@ svg.i{width:1.4em;height:1.4em;stroke:currentColor;fill:none;stroke-width:2;stro
 .tiempo-vacio{background:var(--aviso);border-radius:10px;padding:10px 12px;grid-column:1/-1}
 .zona-links a{font-weight:700}
 .btn-fila{margin:.8rem 0 0}
+.tels{list-style:none;margin:10px 0;padding:0;display:grid;gap:6px}
+.tels li{display:grid;grid-template-columns:8.5rem 1fr;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;background:var(--verdef)}
+.tel-n{font-size:1.25rem;font-weight:800;color:var(--verde2);text-decoration:none;white-space:nowrap}
+@media(max-width:480px){.tels li{grid-template-columns:1fr}}
