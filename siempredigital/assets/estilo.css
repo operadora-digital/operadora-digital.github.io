@@ -141,3 +141,7 @@ footer.pie ul{list-style:none;padding:0;margin:0 0 .6rem;display:flex;flex-wrap:
 .ttx-fast .r{background:#f55}.ttx-fast .g{background:#3d3}.ttx-fast .y{background:#ee0}.ttx-fast .c{background:#0dd}
 @media(max-width:480px){.ttx-fast button{font-size:.78rem;padding:0 2px}}
 @media(min-width:820px){nav.bajo{display:none}.hero .btn{display:inline-block;width:auto;padding:0 28px;margin-right:10px}}
+.video{margin:0}.video video{width:100%;height:auto;border-radius:16px;border:2px solid var(--borde);display:block;background:#222}
+.video figcaption{font-size:.9rem;color:var(--suave);margin-top:6px}
+.pausa{min-height:40px;padding:0 14px;border:2px solid var(--verde);border-radius:10px;background:#fff;color:var(--verde);font-weight:700;cursor:pointer;margin-left:8px}
+@media(min-width:820px){.video{max-width:760px}}
