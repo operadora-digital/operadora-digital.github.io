@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ejemplo: material adaptado a tu municipio · Siempre Digital</title>
+<meta name="description" content="Una ficha de muestra con el nombre y la imagen de un municipio inventado, para ver cómo queda el material adaptado a tu municipio.">
+<link rel="canonical" href="https://operadoradigital.es/siempredigital/ejemplo-municipio/">
+<link rel="stylesheet" href="../assets/estilo.css">
+<style>
+.aviso-ej{background:var(--avisof);border-left:6px solid #8A5A00;padding:.9rem 1rem;border-radius:8px;margin:1rem 0}
+.selector{margin:1rem 0}
+.selector label{display:block;font-weight:700;margin-bottom:.3rem}
+.selector select{width:100%;min-height:56px;font:inherit;padding:.5rem .9rem;border:2px solid var(--verde2);border-radius:14px;background:var(--papel);color:var(--texto)}
+.ficha{background:var(--papel);border:3px solid var(--verde2);border-radius:18px;overflow:hidden;margin:1.2rem 0}
+.ficha-cab{background:var(--verde2);color:#fff;padding:.7rem 1rem}
+.ficha-cab .mun{font-weight:800;font-size:1.15rem;margin:0}
+.ficha-cab .sub{margin:.1rem 0 0;font-size:.9rem;opacity:.95}
+.ficha img{display:block;width:100%;height:auto}
+.ficha-cuerpo{padding:.4rem 1rem 1rem}
+.ficha-cuerpo h2{margin:1rem 0 .3rem;font-size:1.5rem}
+.checks{list-style:none;margin:.6rem 0;padding:0;counter-reset:c}
+.checks li{counter-increment:c;display:flex;gap:.8rem;align-items:flex-start;padding:.8rem 0;border-top:2px solid var(--borde)}
+.checks li::before{content:counter(c);flex:none;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--verde);color:#fff;font-weight:800;font-size:1.3rem;display:flex;align-items:center;justify-content:center}
+.checks b{display:block;font-size:1.25rem}
+.checks span{font-size:1.1rem}
+.ficha-pie{background:var(--gris);padding:.6rem 1rem;font-size:.85rem;color:var(--suave);margin:0}
+.cambia{display:grid;gap:.6rem;margin:.6rem 0;padding:0;list-style:none}
+.cambia li{background:var(--papel);border:2px solid var(--borde);border-radius:12px;padding:.7rem .9rem}
+.cambia b{display:block}
+@media print{
+  header.top,nav.bajo,.no-print,footer.pie{display:none!important}
+  body{background:#fff;padding:0}
+  .ficha{border-width:2px;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="marca" href="../index.html">Siempre Digital</a>
+<p class="lema">Información clara y fiable sobre tecnología</p>
+</div></header>
+<main class="wrap">
+
+<h1 class="no-print">Así queda el material adaptado a tu municipio</h1>
+<p class="meta no-print">Ejemplo creado el 11/12/2026</p>
+
+<div class="aviso-ej no-print">
+<p><strong>Esto es un ejemplo.</strong> Los tres municipios del selector son inventados y no corresponden a ningún ayuntamiento real. Las imágenes y las personas que aparecen están creadas con inteligencia artificial.</p>
+</div>
+
+<div class="selector no-print">
+<label for="mun-sel">Elige un municipio de ejemplo</label>
+<select id="mun-sel">
+<option value="0">Valdemuestra</option>
+<option value="1">Villanueva del Ejemplo</option>
+<option value="2">Peñaejemplo</option>
+</select>
+</div>
+
+<article class="ficha" aria-live="polite">
+<div class="ficha-cab"><p class="mun" id="f-mun">Valdemuestra</p><p class="sub">Conecta con tu familia · Videollamada</p></div>
+<img id="f-img" src="../assets/lamancha.jpg" width="1344" height="756" alt="Una mujer de pelo canoso y una niña se ríen mirando un móvil, sentadas en un banco de una plaza porticada de piedra. Imagen creada con inteligencia artificial.">
+<div class="ficha-cuerpo">
+<h2>Cuatro comprobaciones antes de llamar</h2>
+<p>La visita es tuya aunque no haya viaje. Antes de pulsar el botón, mira esto:</p>
+<ol class="checks">
+<li><div><b>La luz, delante de ti</b><span>La ventana o la lámpara, delante de ti y no a tu espalda. Si no, te verán a contraluz.</span></div></li>
+<li><div><b>El móvil, a la altura de los ojos</b><span>Apóyalo en algo en vez de sujetarlo con la mano: la imagen no tiembla y tienes las dos manos libres.</span></div></li>
+<li><div><b>El sonido</b><span>Si se oye eco o se corta la voz, prueba con auriculares o acércate al móvil.</span></div></li>
+<li><div><b>La conexión</b><span>Si la imagen se congela, mira si vas con Wi-Fi o con datos del móvil y prueba con la otra.</span></div></li>
+</ol>
+</div>
+<p class="ficha-pie"><span id="f-pie">Valdemuestra</span> · Ficha de ejemplo de la sesión «Videollamada con la familia». Imagen creada con inteligencia artificial.</p>
+</article>
+
+<p class="no-print"><button class="btn sec" type="button" id="imprimir">Imprimir esta ficha</button></p>
+
+<section class="no-print">
+<h2>Qué cambia en cada municipio</h2>
+<ul class="cambia">
+<li><b>El nombre del municipio</b>En la cabecera y en el pie de cada ficha, vídeo y guía.</li>
+<li><b>La imagen</b>Puede ser una que facilite el ayuntamiento (la plaza, el paisaje, los edificios públicos).</li>
+<li><b>Los datos locales que se quieran incluir</b>Siempre revisados antes de publicarlos.</li>
+</ul>
+<h2>Qué no cambia</h2>
+<ul class="cambia">
+<li><b>El contenido de cada pieza</b>Se comprueba en fuentes oficiales y se fecha.</li>
+<li><b>Las personas que aparecen</b>No usamos fotos de vecinos sin su permiso por escrito.</li>
+<li><b>La declaración de la IA</b>Las voces y las imágenes creadas con inteligencia artificial se indican siempre.</li>
+</ul>
+</section>
+
+<section class="ayuda no-print">
+<h2>¿Lo vemos con tu municipio?</h2>
+<p>Escríbenos y preparamos una ficha de muestra con el nombre de tu municipio.</p>
+<a class="btn" href="mailto:siempredigital@operadoradigital.es?subject=Ficha%20de%20muestra%20para%20mi%20municipio">Escribir a siempredigital@operadoradigital.es</a>
+</section>
+
+<footer class="pie">
+<ul>
+<li><a href="../quienes-somos/index.html">Quiénes somos</a></li>
+<li><a href="../legal/aviso-legal/index.html">Aviso legal</a></li>
+<li><a href="../legal/privacidad/index.html">Privacidad</a></li>
+<li><a href="../legal/cookies/index.html">Cookies</a></li>
+</ul>
+<p>Información general; no sustituye el consejo de un profesional ni de la entidad oficial correspondiente.</p>
+</footer>
+</main>
+<nav class="bajo" aria-label="Principal"><a href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span>Inicio</span></a><a href="../index.html#ayuntamientos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/></svg><span>Ayuntamientos</span></a><a href="../para-la-familia/index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M15.5 14.3c3 0 5.5 2 5.5 5.2"/></svg><span>Para la familia</span></a></nav>
+<script>
+(function(){
+var M=[
+{n:"Valdemuestra",i:"../assets/lamancha.jpg",a:"Una mujer de pelo canoso y una niña se ríen mirando un móvil, sentadas en un banco de una plaza porticada de piedra. Imagen creada con inteligencia artificial."},
+{n:"Villanueva del Ejemplo",i:"../assets/norte.jpg",a:"Una mujer de pelo canoso y un niño miran un móvil bajo un porche de piedra y madera, con montañas con niebla al fondo. Imagen creada con inteligencia artificial."},
+{n:"Peñaejemplo",i:"../assets/sierra-madrid.jpg",a:"Una mujer de pelo canoso y un chico miran un móvil en la terraza de un café de una plaza de piedra, con montañas nevadas al fondo. Imagen creada con inteligencia artificial."}];
+var s=document.getElementById('mun-sel');
+function p(){var m=M[+s.value]||M[0];
+document.getElementById('f-mun').textContent=m.n;
+document.getElementById('f-pie').textContent=m.n;
+var im=document.getElementById('f-img');im.src=m.i;im.alt=m.a;}
+s.addEventListener('change',p);
+document.getElementById('imprimir').addEventListener('click',function(){window.print();});
+})();
+</script>
+</body>
+</html>
