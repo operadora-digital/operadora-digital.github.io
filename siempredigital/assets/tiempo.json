@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T11:58+00:00",
+ "actualizado": "2026-12-19T16:59+00:00",
  "fuente": "AEMET",
  "capitales": {
   "04013": {
@@ -14,7 +14,7 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 10,
+     "tmin": 11,
      "tmax": 18,
      "cielo": "Poco nuboso",
      "lluvia": 0
@@ -66,7 +66,7 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 4,
+     "tmin": 5,
      "tmax": 17,
      "cielo": "Intervalos nubosos",
      "lluvia": 10
@@ -119,7 +119,7 @@
     {
      "fecha": "2026-12-20",
      "tmin": 9,
-     "tmax": 17,
+     "tmax": 18,
      "cielo": "Nuboso",
      "lluvia": 0
     },
@@ -144,8 +144,8 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 6,
-     "tmax": 12,
+     "tmin": 7,
+     "tmax": 13,
      "cielo": "Muy nuboso con lluvia escasa",
      "lluvia": 100
     },
@@ -222,8 +222,8 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 3,
-     "tmax": 8,
+     "tmin": 4,
+     "tmax": 7,
      "cielo": "Muy nuboso con lluvia",
      "lluvia": 100
     },
@@ -248,7 +248,7 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 0,
+     "tmin": 1,
      "tmax": 10,
      "cielo": "Nuboso con lluvia escasa",
      "lluvia": 95
@@ -274,8 +274,8 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 7,
-     "tmax": 13,
+     "tmin": 8,
+     "tmax": 12,
      "cielo": "Nuboso con lluvia",
      "lluvia": 100
     },
@@ -326,14 +326,14 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 12,
+     "tmin": 16,
      "tmax": 18,
      "cielo": "Muy nuboso con lluvia escasa",
      "lluvia": 90
     },
     {
      "fecha": "2026-12-21",
-     "tmin": 11,
+     "tmin": 14,
      "tmax": 16,
      "cielo": "Intervalos nubosos con lluvia",
      "lluvia": 100
@@ -359,8 +359,8 @@
     },
     {
      "fecha": "2026-12-21",
-     "tmin": 18,
-     "tmax": 22,
+     "tmin": 19,
+     "tmax": 21,
      "cielo": "Muy nuboso con lluvia escasa",
      "lluvia": 100
     }
@@ -371,21 +371,21 @@
    "dias": [
     {
      "fecha": "2026-12-19",
-     "tmin": 18,
-     "tmax": 22,
+     "tmin": 17,
+     "tmax": 24,
      "cielo": "Nuboso con lluvia escasa",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 19,
-     "tmax": 23,
+     "tmin": 16,
+     "tmax": 22,
      "cielo": "Intervalos nubosos con lluvia escasa",
      "lluvia": 100
     },
     {
      "fecha": "2026-12-21",
-     "tmin": 18,
+     "tmin": 15,
      "tmax": 22,
      "cielo": "Nuboso con lluvia escasa",
      "lluvia": 95
@@ -457,7 +457,7 @@
     {
      "fecha": "2026-12-20",
      "tmin": 3,
-     "tmax": 7,
+     "tmax": 8,
      "cielo": "Intervalos nubosos con lluvia",
      "lluvia": 100
     },
@@ -508,8 +508,8 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 1,
-     "tmax": 8,
+     "tmin": 2,
+     "tmax": 9,
      "cielo": "Muy nuboso",
      "lluvia": 40
     },
@@ -534,8 +534,8 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 1,
-     "tmax": 6,
+     "tmin": 2,
+     "tmax": 8,
      "cielo": "Cubierto con lluvia",
      "lluvia": 100
     },
@@ -586,7 +586,7 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 5,
+     "tmin": 6,
      "tmax": 9,
      "cielo": "Muy nuboso con lluvia escasa",
      "lluvia": 90
@@ -613,7 +613,7 @@
     {
      "fecha": "2026-12-20",
      "tmin": 5,
-     "tmax": 8,
+     "tmax": 9,
      "cielo": "Intervalos nubosos con lluvia escasa",
      "lluvia": 80
     },
@@ -638,14 +638,14 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": -1,
-     "tmax": 7,
+     "tmin": 1,
+     "tmax": 8,
      "cielo": "Nuboso con lluvia escasa",
      "lluvia": 95
     },
     {
      "fecha": "2026-12-21",
-     "tmin": 0,
+     "tmin": -1,
      "tmax": 7,
      "cielo": "Cubierto con lluvia escasa",
      "lluvia": 90
@@ -665,7 +665,7 @@
     {
      "fecha": "2026-12-20",
      "tmin": 6,
-     "tmax": 11,
+     "tmax": 12,
      "cielo": "Nuboso",
      "lluvia": 5
     },
@@ -690,8 +690,8 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 5,
-     "tmax": 10,
+     "tmin": 4,
+     "tmax": 12,
      "cielo": "Nuboso",
      "lluvia": 30
     },
@@ -716,7 +716,7 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 0,
+     "tmin": 1,
      "tmax": 9,
      "cielo": "Muy nuboso con lluvia escasa",
      "lluvia": 100
@@ -846,8 +846,8 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 6,
-     "tmax": 13,
+     "tmin": 7,
+     "tmax": 11,
      "cielo": "Intervalos nubosos con lluvia escasa",
      "lluvia": 100
     },
@@ -873,7 +873,7 @@
     {
      "fecha": "2026-12-20",
      "tmin": 10,
-     "tmax": 18,
+     "tmax": 17,
      "cielo": "Intervalos nubosos",
      "lluvia": 45
     },
@@ -899,7 +899,7 @@
     {
      "fecha": "2026-12-20",
      "tmin": 11,
-     "tmax": 18,
+     "tmax": 19,
      "cielo": "Poco nuboso",
      "lluvia": 5
     },
@@ -924,7 +924,7 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 11,
+     "tmin": 10,
      "tmax": 18,
      "cielo": "Intervalos nubosos",
      "lluvia": 15
@@ -950,7 +950,7 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 10,
+     "tmin": 11,
      "tmax": 18,
      "cielo": "Poco nuboso",
      "lluvia": 5
@@ -1002,7 +1002,7 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 5,
+     "tmin": 6,
      "tmax": 12,
      "cielo": "Poco nuboso",
      "lluvia": 5
@@ -1132,8 +1132,8 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 5,
-     "tmax": 11,
+     "tmin": 6,
+     "tmax": 12,
      "cielo": "Intervalos nubosos con lluvia escasa",
      "lluvia": 100
     },
@@ -1158,7 +1158,7 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 10,
+     "tmin": 8,
      "tmax": 18,
      "cielo": "Poco nuboso",
      "lluvia": 0
@@ -1289,7 +1289,7 @@
     {
      "fecha": "2026-12-20",
      "tmin": 6,
-     "tmax": 11,
+     "tmax": 10,
      "cielo": "Muy nuboso con lluvia",
      "lluvia": 100
     },
@@ -1340,7 +1340,7 @@
     },
     {
      "fecha": "2026-12-20",
-     "tmin": 14,
+     "tmin": 13,
      "tmax": 18,
      "cielo": "Intervalos nubosos con lluvia",
      "lluvia": 100
