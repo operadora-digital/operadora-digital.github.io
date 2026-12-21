@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T21:32+00:00",
+ "actualizado": "2026-12-21T05:29+00:00",
  "fuente": "AEMET",
  "capitales": {
   "04013": {
@@ -1127,7 +1127,7 @@
      "fecha": "2026-12-20",
      "tmin": 6,
      "tmax": 12,
-     "cielo": "Intervalos nubosos",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
@@ -1135,13 +1135,13 @@
      "tmin": 6,
      "tmax": 9,
      "cielo": "Muy nuboso con lluvia escasa",
-     "lluvia": 95
+     "lluvia": 100
     },
     {
      "fecha": "2026-12-22",
      "tmin": 7,
      "tmax": 11,
-     "cielo": "Muy nuboso con lluvia escasa",
+     "cielo": "Intervalos nubosos con lluvia escasa",
      "lluvia": 100
     }
    ]
