@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T13:39+00:00",
+ "actualizado": "2026-12-25T22:49+00:00",
  "fuente": "AEMET",
  "capitales": {
   "04013": {
@@ -9,14 +9,14 @@
      "fecha": "2026-12-25",
      "tmin": 10,
      "tmax": 19,
-     "cielo": "Despejado",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": 12,
      "tmax": 21,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
@@ -35,7 +35,7 @@
      "fecha": "2026-12-25",
      "tmin": 9,
      "tmax": 18,
-     "cielo": "Despejado",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
@@ -49,7 +49,7 @@
      "fecha": "2026-12-27",
      "tmin": 8,
      "tmax": 17,
-     "cielo": "Poco nuboso",
+     "cielo": "Muy nuboso",
      "lluvia": 0
     }
    ]
@@ -94,7 +94,7 @@
      "fecha": "2026-12-26",
      "tmin": 5,
      "tmax": 21,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
@@ -113,7 +113,7 @@
      "fecha": "2026-12-25",
      "tmin": 7,
      "tmax": 19,
-     "cielo": "Despejado",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
@@ -205,7 +205,7 @@
      "fecha": "2026-12-27",
      "tmin": 4,
      "tmax": 19,
-     "cielo": "Poco nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     }
    ]
@@ -257,8 +257,8 @@
      "fecha": "2026-12-27",
      "tmin": -2,
      "tmax": 9,
-     "cielo": "Cubierto",
-     "lluvia": 5
+     "cielo": "Muy nuboso",
+     "lluvia": 0
     }
    ]
   },
@@ -283,7 +283,7 @@
      "fecha": "2026-12-27",
      "tmin": 8,
      "tmax": 14,
-     "cielo": "Muy nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     }
    ]
@@ -295,21 +295,21 @@
      "fecha": "2026-12-25",
      "tmin": 2,
      "tmax": 18,
-     "cielo": "Poco nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": 1,
-     "tmax": 16,
-     "cielo": "Intervalos nubosos con lluvia escasa",
-     "lluvia": 65
+     "tmax": 17,
+     "cielo": "Intervalos nubosos",
+     "lluvia": 20
     },
     {
      "fecha": "2026-12-27",
-     "tmin": 9,
+     "tmin": 8,
      "tmax": 12,
-     "cielo": "Muy nuboso con lluvia",
+     "cielo": "Cubierto con lluvia",
      "lluvia": 100
     }
    ]
@@ -321,22 +321,22 @@
      "fecha": "2026-12-25",
      "tmin": 7,
      "tmax": 20,
-     "cielo": "Nubes altas",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": 7,
      "tmax": 21,
-     "cielo": "Despejado",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-27",
      "tmin": 6,
      "tmax": 17,
-     "cielo": "Nuboso con lluvia escasa",
-     "lluvia": 65
+     "cielo": "Intervalos nubosos",
+     "lluvia": 10
     }
    ]
   },
@@ -347,7 +347,7 @@
      "fecha": "2026-12-25",
      "tmin": 19,
      "tmax": 22,
-     "cielo": "Despejado",
+     "cielo": "Calima",
      "lluvia": 0
     },
     {
@@ -360,9 +360,9 @@
     {
      "fecha": "2026-12-27",
      "tmin": 17,
-     "tmax": 22,
-     "cielo": "Muy nuboso",
-     "lluvia": 10
+     "tmax": 21,
+     "cielo": "Nuboso",
+     "lluvia": 0
     }
    ]
   },
@@ -373,22 +373,22 @@
      "fecha": "2026-12-25",
      "tmin": 18,
      "tmax": 22,
-     "cielo": "Despejado",
+     "cielo": "Calima",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": 18,
      "tmax": 22,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-27",
      "tmin": 17,
      "tmax": 22,
-     "cielo": "Intervalos nubosos",
-     "lluvia": 15
+     "cielo": "Poco nuboso",
+     "lluvia": 5
     }
    ]
   },
@@ -399,15 +399,15 @@
      "fecha": "2026-12-25",
      "tmin": 7,
      "tmax": 14,
-     "cielo": "Poco nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": 7,
      "tmax": 15,
-     "cielo": "Intervalos nubosos",
-     "lluvia": 30
+     "cielo": "Poco nuboso",
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-27",
@@ -425,22 +425,22 @@
      "fecha": "2026-12-25",
      "tmin": -1,
      "tmax": 13,
-     "cielo": "Nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": -2,
      "tmax": 10,
-     "cielo": "Poco nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-27",
      "tmin": 2,
      "tmax": 8,
-     "cielo": "Cubierto con lluvia escasa",
-     "lluvia": 75
+     "cielo": "Cubierto",
+     "lluvia": 25
     }
    ]
   },
@@ -451,7 +451,7 @@
      "fecha": "2026-12-25",
      "tmin": 1,
      "tmax": 12,
-     "cielo": "Poco nuboso",
+     "cielo": "Niebla ",
      "lluvia": 0
     },
     {
@@ -465,8 +465,8 @@
      "fecha": "2026-12-27",
      "tmin": 1,
      "tmax": 9,
-     "cielo": "Muy nuboso",
-     "lluvia": 15
+     "cielo": "Intervalos nubosos",
+     "lluvia": 10
     }
    ]
   },
@@ -477,14 +477,14 @@
      "fecha": "2026-12-25",
      "tmin": -3,
      "tmax": 7,
-     "cielo": "Despejado",
+     "cielo": "Niebla ",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": -3,
      "tmax": 7,
-     "cielo": "Poco nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
@@ -503,7 +503,7 @@
      "fecha": "2026-12-25",
      "tmin": -1,
      "tmax": 11,
-     "cielo": "Poco nuboso",
+     "cielo": "Niebla ",
      "lluvia": 0
     },
     {
@@ -543,8 +543,8 @@
      "fecha": "2026-12-27",
      "tmin": 0,
      "tmax": 8,
-     "cielo": "Muy nuboso",
-     "lluvia": 10
+     "cielo": "Cubierto",
+     "lluvia": 0
     }
    ]
   },
@@ -555,7 +555,7 @@
      "fecha": "2026-12-25",
      "tmin": 2,
      "tmax": 18,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
@@ -569,8 +569,8 @@
      "fecha": "2026-12-27",
      "tmin": -3,
      "tmax": 8,
-     "cielo": "Cubierto con lluvia escasa",
-     "lluvia": 80
+     "cielo": "Muy nuboso con lluvia escasa",
+     "lluvia": 60
     }
    ]
   },
@@ -581,7 +581,7 @@
      "fecha": "2026-12-25",
      "tmin": -2,
      "tmax": 8,
-     "cielo": "Muy nuboso",
+     "cielo": "Niebla ",
      "lluvia": 0
     },
     {
@@ -595,7 +595,7 @@
      "fecha": "2026-12-27",
      "tmin": -2,
      "tmax": 8,
-     "cielo": "Muy nuboso",
+     "cielo": "Cubierto",
      "lluvia": 0
     }
    ]
@@ -607,21 +607,21 @@
      "fecha": "2026-12-25",
      "tmin": -1,
      "tmax": 5,
-     "cielo": "Muy nuboso",
+     "cielo": "Niebla ",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": -2,
      "tmax": 7,
-     "cielo": "Muy nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-27",
      "tmin": -2,
      "tmax": 8,
-     "cielo": "Nuboso",
+     "cielo": "Muy nuboso",
      "lluvia": 0
     }
    ]
@@ -633,7 +633,7 @@
      "fecha": "2026-12-25",
      "tmin": 3,
      "tmax": 18,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
@@ -647,7 +647,7 @@
      "fecha": "2026-12-27",
      "tmin": -1,
      "tmax": 8,
-     "cielo": "Muy nuboso",
+     "cielo": "Cubierto",
      "lluvia": 0
     }
    ]
@@ -659,7 +659,7 @@
      "fecha": "2026-12-25",
      "tmin": 0,
      "tmax": 17,
-     "cielo": "Poco nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
@@ -737,7 +737,7 @@
      "fecha": "2026-12-25",
      "tmin": 3,
      "tmax": 17,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
@@ -763,7 +763,7 @@
      "fecha": "2026-12-25",
      "tmin": 1,
      "tmax": 16,
-     "cielo": "Despejado",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
@@ -777,7 +777,7 @@
      "fecha": "2026-12-27",
      "tmin": -2,
      "tmax": 13,
-     "cielo": "Nubes altas",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     }
    ]
@@ -789,7 +789,7 @@
      "fecha": "2026-12-25",
      "tmin": 11,
      "tmax": 19,
-     "cielo": "Nubes altas",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
@@ -803,8 +803,8 @@
      "fecha": "2026-12-27",
      "tmin": 8,
      "tmax": 15,
-     "cielo": "Muy nuboso",
-     "lluvia": 25
+     "cielo": "Nubes altas",
+     "lluvia": 0
     }
    ]
   },
@@ -815,7 +815,7 @@
      "fecha": "2026-12-25",
      "tmin": 6,
      "tmax": 21,
-     "cielo": "Nubes altas",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
@@ -829,8 +829,8 @@
      "fecha": "2026-12-27",
      "tmin": 5,
      "tmax": 15,
-     "cielo": "Intervalos nubosos",
-     "lluvia": 15
+     "cielo": "Nubes altas",
+     "lluvia": 0
     }
    ]
   },
@@ -841,7 +841,7 @@
      "fecha": "2026-12-25",
      "tmin": 1,
      "tmax": 10,
-     "cielo": "Nubes altas",
+     "cielo": "Niebla ",
      "lluvia": 0
     },
     {
@@ -855,7 +855,7 @@
      "fecha": "2026-12-27",
      "tmin": 2,
      "tmax": 13,
-     "cielo": "Nubes altas",
+     "cielo": "Cubierto",
      "lluvia": 0
     }
    ]
@@ -882,7 +882,7 @@
      "tmin": 7,
      "tmax": 17,
      "cielo": "Nubes altas",
-     "lluvia": 5
+     "lluvia": 0
     }
    ]
   },
@@ -893,14 +893,14 @@
      "fecha": "2026-12-25",
      "tmin": 8,
      "tmax": 23,
-     "cielo": "Poco nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": 11,
      "tmax": 21,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
@@ -919,7 +919,7 @@
      "fecha": "2026-12-25",
      "tmin": 4,
      "tmax": 22,
-     "cielo": "Despejado",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
@@ -933,7 +933,7 @@
      "fecha": "2026-12-27",
      "tmin": 7,
      "tmax": 18,
-     "cielo": "Nubes altas",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     }
    ]
@@ -1023,21 +1023,21 @@
      "fecha": "2026-12-25",
      "tmin": 8,
      "tmax": 18,
-     "cielo": "Despejado",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": 8,
      "tmax": 17,
-     "cielo": "Muy nuboso con lluvia escasa",
+     "cielo": "Cubierto con lluvia escasa",
      "lluvia": 100
     },
     {
      "fecha": "2026-12-27",
      "tmin": 11,
      "tmax": 15,
-     "cielo": "Muy nuboso con lluvia escasa",
+     "cielo": "Cubierto con lluvia escasa",
      "lluvia": 85
     }
    ]
@@ -1057,14 +1057,14 @@
      "tmin": 1,
      "tmax": 13,
      "cielo": "Muy nuboso",
-     "lluvia": 45
+     "lluvia": 25
     },
     {
      "fecha": "2026-12-27",
-     "tmin": 5,
+     "tmin": 6,
      "tmax": 10,
      "cielo": "Cubierto con lluvia escasa",
-     "lluvia": 70
+     "lluvia": 90
     }
    ]
   },
@@ -1082,15 +1082,15 @@
      "fecha": "2026-12-26",
      "tmin": 3,
      "tmax": 15,
-     "cielo": "Nubes altas",
-     "lluvia": 5
+     "cielo": "Poco nuboso",
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-27",
-     "tmin": 8,
-     "tmax": 13,
-     "cielo": "Nuboso",
-     "lluvia": 20
+     "tmin": 7,
+     "tmax": 14,
+     "cielo": "Nubes altas",
+     "lluvia": 5
     }
    ]
   },
@@ -1108,15 +1108,15 @@
      "fecha": "2026-12-26",
      "tmin": 7,
      "tmax": 16,
-     "cielo": "Muy nuboso con lluvia escasa",
-     "lluvia": 55
+     "cielo": "Muy nuboso",
+     "lluvia": 15
     },
     {
      "fecha": "2026-12-27",
-     "tmin": 8,
+     "tmin": 9,
      "tmax": 14,
-     "cielo": "Nubes altas",
-     "lluvia": 5
+     "cielo": "Intervalos nubosos",
+     "lluvia": 10
     }
    ]
   },
@@ -1127,7 +1127,7 @@
      "fecha": "2026-12-25",
      "tmin": 2,
      "tmax": 15,
-     "cielo": "Despejado",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
@@ -1160,7 +1160,7 @@
      "fecha": "2026-12-26",
      "tmin": 10,
      "tmax": 24,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
@@ -1179,13 +1179,13 @@
      "fecha": "2026-12-25",
      "tmin": 4,
      "tmax": 17,
-     "cielo": "Nubes altas",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": 4,
-     "tmax": 19,
+     "tmax": 18,
      "cielo": "Poco nuboso",
      "lluvia": 0
     },
@@ -1210,15 +1210,15 @@
     },
     {
      "fecha": "2026-12-26",
-     "tmin": 3,
+     "tmin": 2,
      "tmax": 16,
      "cielo": "Poco nuboso",
-     "lluvia": 5
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-27",
      "tmin": 8,
-     "tmax": 14,
+     "tmax": 13,
      "cielo": "Cubierto con lluvia",
      "lluvia": 100
     }
@@ -1231,13 +1231,13 @@
      "fecha": "2026-12-25",
      "tmin": 7,
      "tmax": 14,
-     "cielo": "Muy nuboso",
+     "cielo": "Niebla ",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": 7,
-     "tmax": 15,
+     "tmax": 16,
      "cielo": "Poco nuboso",
      "lluvia": 0
     },
@@ -1262,8 +1262,8 @@
     },
     {
      "fecha": "2026-12-26",
-     "tmin": 3,
-     "tmax": 16,
+     "tmin": 2,
+     "tmax": 15,
      "cielo": "Poco nuboso",
      "lluvia": 0
     },
@@ -1283,14 +1283,14 @@
      "fecha": "2026-12-25",
      "tmin": 3,
      "tmax": 16,
-     "cielo": "Nubes altas",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-26",
      "tmin": 4,
      "tmax": 17,
-     "cielo": "Despejado",
+     "cielo": "Poco nuboso",
      "lluvia": 0
     },
     {
@@ -1309,7 +1309,7 @@
      "fecha": "2026-12-25",
      "tmin": 15,
      "tmax": 18,
-     "cielo": "Poco nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
@@ -1342,7 +1342,7 @@
      "fecha": "2026-12-26",
      "tmin": 10,
      "tmax": 19,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
