@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tu madre y tú, protagonistas de un libro ilustrado</title>
+<meta name="claude:search" content="Página de presentación de un libro ilustrado personalizado en el que una madre y su hija son las protagonistas. Se ven la portada y varias páginas de muestra, qué se puede cambiar, el precio previsto y cómo avisar de que interesa.">
+<meta name="description" content="Un libro de tapa dura y a todo color, de 24 páginas, en el que tu madre y tú sois las protagonistas: con vuestras caras dibujadas, vuestros nombres y tu dedicatoria.">
+<link rel="canonical" href="https://operadoradigital.es/tu-cuento/">
+<meta property="og:title" content="Tu madre y tú, protagonistas de un libro ilustrado">
+<meta property="og:description" content="El misterio del cuaderno azul: 24 páginas con vuestras caras dibujadas, vuestros nombres y tu dedicatoria.">
+<meta property="og:image" content="https://operadoradigital.es/tu-cuento/portada.jpg">
+<style>
+@font-face{font-family:Lora;src:url(lora.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--azul:#24427a;--mostaza:#f0b62f;--tinta:#1d2230;--suave:#4b5264}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--tinta);font:19px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+.c{max-width:1140px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.05rem,5vw,3.2rem)}h2{font-size:clamp(1.65rem,3.6vw,2.3rem);color:var(--azul)}h3{font-size:1.25rem}
+p{margin:.8rem 0;max-width:62ch}img{display:block;max-width:100%;height:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:.7rem 1.5rem;border-radius:8px;font-weight:700;text-decoration:none;font-size:1.1rem;border:2px solid var(--azul);color:var(--azul);background:#fff}
+.btn.uno{background:var(--mostaza);border-color:var(--mostaza);color:#1d2230}
+a:focus-visible,button:focus-visible,summary:focus-visible,.tira:focus-visible{outline:3px solid var(--mostaza);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--azul);color:#fff}
+.hero .c{display:grid;gap:26px;align-items:center;padding-top:30px;padding-bottom:36px}
+.hero img{border-radius:3px 8px 8px 3px;box-shadow:-5px 0 0 #172c54,0 18px 40px #0b173266;width:100%;max-width:470px;margin:0 auto}
+.hero p{font-size:1.15rem}.hero .ficha{display:flex;flex-wrap:wrap;gap:8px}.ficha span{border:1.5px solid #9fb4dc;border-radius:6px;padding:4px 12px;font-size:1.05rem;font-weight:600}.hero small{display:block;font-size:1rem;color:#d5deef;margin-top:14px}
+@media(min-width:800px){.hero .c{grid-template-columns:1fr 1.05fr;gap:56px;padding-top:52px;padding-bottom:56px}}
+</style>
+<header class="hero"><div class="c">
+<img src="portada.jpg" width="1000" height="1000" alt="Portada del libro El misterio del cuaderno azul, con Rosa y Lucía dibujadas en la plaza de su pueblo">
+<div>
+<h1>Tu madre y tú, protagonistas de un libro ilustrado</h1>
+<p>Un cuento para mayores, con humor y con un secreto de familia. Con vuestras caras dibujadas, vuestros nombres y tu dedicatoria en la primera página.</p>
+<p class="ficha"><span>Tapa dura</span><span>A todo color</span><span>Papel grueso, de 200 g</span></p>
+<p><a class="btn uno" href="#quiero">Quiero uno así</a></p>
+<small>Todavía no está a la venta. Rosa y Lucía, las de la portada, son una familia inventada para enseñártelo.</small>
+</div></div></header>
+
+<style>
+.peli{background:#eaf1fb;padding:44px 0}.peli video{display:block;width:100%;max-width:900px;margin:0 auto;aspect-ratio:16/9;border-radius:8px;background:#24427a}
+.peli h2{text-align:center;margin-bottom:22px}
+</style>
+<section class="peli"><div class="c"><h2>Míralo en 27 segundos</h2>
+<video controls playsinline preload="none" poster="video.jpg" src="video.mp4" id="peli" aria-label="Vídeo del cuento, con voz y subtítulos"></video>
+</div></section>
+
+<style>
+.dentro{padding:52px 0 44px}
+.tira{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px max(20px,calc((100vw - 1100px)/2)) 18px;scroll-behavior:smooth}
+.pag{flex:0 0 min(82vw,480px);scroll-snap-align:center;margin:0;border:1px solid #d8dce6;border-radius:4px;overflow:hidden;background:#fffaf0}
+.mandos{display:flex;gap:12px}.mandos button{min-width:56px;min-height:52px;border:2px solid var(--azul);background:#fff;color:var(--azul);border-radius:8px;font:700 1.05rem system-ui,sans-serif;padding:0 18px;cursor:pointer}
+</style>
+<section class="dentro">
+<div class="c"><h2>¿Dónde está el cuaderno azul de mamá?</h2>
+<p>Lucía va a casa de su madre a copiar las recetas de siempre y encuentra el cajón vacío. Rosa disimula. Lucía saca la libreta y sale a preguntar por el pueblo. Lo que descubre no es una receta.</p></div>
+<div class="tira" id="tira" tabindex="0" role="group" aria-label="Páginas de muestra del libro">
+<figure class="pag"><img src="p1.jpg" width="1000" height="1000" alt="Lucía llega a casa: «Mamá, vengo a copiar tu cuaderno de recetas»"></figure>
+<figure class="pag"><img loading="lazy" src="p2.jpg" width="1000" height="1000" alt="El cajón está vacío y Rosa sigue secando un plato"></figure>
+<figure class="pag"><img loading="lazy" src="p3.jpg" width="1000" height="1000" alt="Rosa cambia de tema delante del Ayuntamiento"></figure>
+<figure class="pag"><img loading="lazy" src="p4.jpg" width="1000" height="1000" alt="El frutero cuenta que aprendió a cocinar con el cuaderno"></figure>
+<figure class="pag"><img loading="lazy" src="p5.jpg" width="1000" height="1000" alt="La camarera también tuvo el cuaderno; Rosa se esconde detrás de la taza"></figure>
+<figure class="pag"><img loading="lazy" src="p6.jpg" width="1000" height="1000" alt="Página con la lista de pistas de Lucía"></figure>
+<figure class="pag"><img loading="lazy" src="p7.jpg" width="1000" height="1000" alt="Un vecino mayor confiesa en un banco que lo tiene él"></figure>
+<figure class="pag"><img loading="lazy" src="p8.jpg" width="1000" height="1000" alt="Madre e hija vuelven entre viñas al atardecer"></figure>
+</div>
+<div class="c"><div class="mandos"><button type="button" id="ant" aria-label="Página anterior">← Anterior</button><button type="button" id="sig" aria-label="Página siguiente">Siguiente →</button></div>
+<p>El final no te lo enseñamos aquí.</p></div>
+</section>
+
+<style>
+.cambia{background:#eaf1fb}.cambia>img{width:100%;max-height:520px;object-fit:cover}
+.cambia .c{padding-top:48px;padding-bottom:52px}
+.cuatro{display:grid;gap:20px 40px;margin-top:22px}@media(min-width:700px){.cuatro{grid-template-columns:1fr 1fr}}
+.cuatro p{margin:.3rem 0 0}
+</style>
+<section class="cambia">
+<img loading="lazy" src="cena.jpg" width="1200" height="677" alt="Cena con los vecinos: seis personas riéndose alrededor de la mesa">
+<div class="c"><h2>La historia ya está escrita. Lo vuestro lo pones tú</h2>
+<div class="cuatro">
+<div><h3>Vuestras caras</h3><p>Os dibujamos a las dos a partir de una foto, en todas las escenas en las que salís. Compruebas el parecido antes de imprimir nada.</p></div>
+<div><h3>Vuestros nombres</h3><p>En la portada y dentro del cuento.</p></div>
+<div><h3>Vuestro pueblo o ciudad</h3><p>El nombre del sitio y el de ese edificio que tu madre te ha enseñado cien veces.</p></div>
+<div><h3>Tu dedicatoria</h3><p>La primera página es tuya, para lo que nunca encuentras el momento de decirle.</p></div>
+</div>
+<p style="margin-top:26px">De momento hay una sola historia y es de madre e hija. Si la querrías para tu padre, tu hijo o tu abuela, dínoslo: así sabremos cuál dibujar después.</p>
+</div></section>
+
+<style>
+.quiero{background:var(--azul);color:#fff}.quiero .c{display:grid;gap:30px;padding-top:52px;padding-bottom:56px}
+.quiero h2{color:#fff}.precio{font:700 3.2rem/1 Lora,Georgia,serif;color:var(--mostaza);margin:16px 0 6px}
+.quiero ul{padding-left:1.2rem;margin:.8rem 0}.quiero li{margin:.35rem 0}
+.caja{background:#fff;color:var(--tinta);border-radius:10px;padding:26px 24px}.caja h3{color:var(--azul);font-size:1.45rem}
+.caja .btn{width:100%;margin-top:12px}.nota{font-size:1rem;color:var(--suave)}
+@media(min-width:800px){.quiero .c{grid-template-columns:1fr 1fr;gap:56px;align-items:center}}
+</style>
+<section class="quiero" id="quiero"><div class="c">
+<div><h2>El libro</h2>
+<p class="precio">49,90 €</p><p style="margin-top:0">Precio previsto, con el envío a la península incluido.</p>
+<ul><li><b>Tapa dura</b> de 2,5 mm, con acabado mate</li><li><b>A todo color</b> en sus 24 páginas</li><li><b>Papel brillo de 200 g</b>: pesa más del doble que un folio normal, de 80 g</li><li>21 × 21 cm, con lomo cuadrado</li><li>Una página al final para escribir vuestra propia receta</li><li>Antes de imprimir ves la portada, la dedicatoria y una escena, y das el visto bueno</li></ul></div>
+<div class="caja"><h3>¿Lo comprarías? Dínoslo</h3>
+<p>Aún no lo vendemos. Primero queremos saber si hay gente que lo regalaría. Escríbenos «cuaderno azul» y para quién sería.</p>
+<a class="btn uno" href="https://www.facebook.com/profile.php?id=61596927667585" rel="noopener" data-goatcounter-click="cuento-facebook">Escribir por Facebook</a>
+<a class="btn" href="https://www.instagram.com/historiasdetodaunavida/" rel="noopener" data-goatcounter-click="cuento-instagram">Escribir por Instagram</a>
+<p class="nota">No pagas nada ni te comprometes a nada. No nos mandes fotos todavía.</p></div>
+</div></section>
+
+<style>
+.dudas{padding:50px 0 30px}details{border-bottom:1px solid #cfd5e2;padding:4px 0}summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:48px}details p{margin:0 0 16px}
+footer{border-top:1px solid #d8dce6;font-size:1rem;color:var(--suave);padding:18px 0 34px}footer a{color:#1f4b99}
+</style>
+<section class="dudas"><div class="c"><h2>Antes de que preguntes</h2>
+<details open><summary>¿Los dibujos están hechos con inteligencia artificial?</summary><p>Sí. Los hace una inteligencia artificial y después revisamos caras, manos y detalles, uno a uno. Aun así, puede quedar algún error. La voz del vídeo también es artificial.</p></details>
+<details><summary>¿Cuándo se podrá comprar?</summary><p>No hay fecha. Si hay bastante gente interesada, lo pondremos a la venta y lo anunciaremos en esta página.</p></details>
+<details open><summary>¿Quién lo hace?</summary><p>Una persona, no una empresa: quien lleva «Historias de Toda una Vida», el canal de historias narradas. Si quieres saber más de quién está detrás, escribe a <a href="mailto:iapararestaurantes.es@gmail.com">iapararestaurantes.es@gmail.com</a> y te contesta.</p></details>
+</div></section>
+<footer><div class="c"><a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a><br>Dibujos y voz hechos con inteligencia artificial: pueden contener errores.</div></footer>
+<script>
+document.getElementById('peli').addEventListener('play',()=>window.goatcounter&&goatcounter.count&&goatcounter.count({path:'cuento-video',title:'Video del cuento',event:true}),{once:true});
+{const t=document.getElementById('tira'),m=d=>t.scrollBy({left:d*(t.firstElementChild.offsetWidth+18)});
+document.getElementById('ant').onclick=()=>m(-1);document.getElementById('sig').onclick=()=>m(1);
+t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();m(1)}if(e.key==='ArrowLeft'){e.preventDefault();m(-1)}})}
+</script>
+<script data-goatcounter="https://operadoradigital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
