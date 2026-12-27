@@ -1,17 +1,10 @@
 {
- "actualizado": "2026-12-27T05:38+00:00",
+ "actualizado": "2026-12-27T13:07+00:00",
  "fuente": "AEMET",
  "capitales": {
   "04013": {
    "nombre": "Almería",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 6,
-     "tmax": 21,
-     "cielo": "Despejado",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 11,
@@ -25,6 +18,13 @@
      "tmax": 19,
      "cielo": "Poco nuboso",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 9,
+     "tmax": 18,
+     "cielo": "Nubes altas",
+     "lluvia": 0
     }
    ]
   },
@@ -32,24 +32,24 @@
    "nombre": "Cádiz",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 8,
-     "tmax": 18,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 9,
      "tmax": 17,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
      "tmin": 10,
      "tmax": 18,
-     "cielo": "Nuboso",
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 9,
+     "tmax": 18,
+     "cielo": "Nubes altas",
      "lluvia": 0
     }
    ]
@@ -57,13 +57,6 @@
   "14021": {
    "nombre": "Córdoba",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 2,
-     "tmax": 19,
-     "cielo": "Despejado",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 1,
@@ -75,6 +68,13 @@
      "fecha": "2026-12-28",
      "tmin": 4,
      "tmax": 18,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 3,
+     "tmax": 17,
      "cielo": "Nubes altas",
      "lluvia": 0
     }
@@ -84,17 +84,10 @@
    "nombre": "Granada",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 5,
-     "tmax": 20,
-     "cielo": "Despejado",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 8,
      "tmax": 20,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
@@ -103,6 +96,13 @@
      "tmax": 16,
      "cielo": "Poco nuboso",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 6,
+     "tmax": 18,
+     "cielo": "Nubes altas",
+     "lluvia": 0
     }
    ]
   },
@@ -110,17 +110,10 @@
    "nombre": "Huelva",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 5,
-     "tmax": 20,
-     "cielo": "Despejado",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 7,
      "tmax": 19,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
@@ -128,6 +121,13 @@
      "tmin": 7,
      "tmax": 19,
      "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 7,
+     "tmax": 18,
+     "cielo": "Nubes altas",
      "lluvia": 0
     }
    ]
@@ -136,23 +136,23 @@
    "nombre": "Jaén",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 9,
-     "tmax": 19,
-     "cielo": "Despejado",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 8,
      "tmax": 18,
-     "cielo": "Poco nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
      "tmin": 6,
      "tmax": 15,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 7,
+     "tmax": 16,
      "cielo": "Nubes altas",
      "lluvia": 0
     }
@@ -162,17 +162,10 @@
    "nombre": "Málaga",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 4,
-     "tmax": 23,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 9,
      "tmax": 22,
-     "cielo": "Poco nuboso",
+     "cielo": "Nuboso",
      "lluvia": 0
     },
     {
@@ -181,6 +174,13 @@
      "tmax": 19,
      "cielo": "Muy nuboso",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 9,
+     "tmax": 19,
+     "cielo": "Nubes altas",
+     "lluvia": 0
     }
    ]
   },
@@ -188,17 +188,10 @@
    "nombre": "Sevilla",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 4,
-     "tmax": 20,
-     "cielo": "Despejado",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 4,
      "tmax": 20,
-     "cielo": "Poco nuboso",
+     "cielo": "Despejado",
      "lluvia": 0
     },
     {
@@ -206,6 +199,13 @@
      "tmin": 8,
      "tmax": 20,
      "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 6,
+     "tmax": 20,
+     "cielo": "Nubes altas",
      "lluvia": 0
     }
    ]
@@ -214,13 +214,6 @@
    "nombre": "Huesca",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 3,
-     "tmax": 14,
-     "cielo": "Nubes altas",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 1,
      "tmax": 13,
@@ -229,9 +222,16 @@
     },
     {
      "fecha": "2026-12-28",
-     "tmin": 5,
-     "tmax": 16,
+     "tmin": 4,
+     "tmax": 15,
      "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 1,
+     "tmax": 8,
+     "cielo": "Nuboso",
      "lluvia": 0
     }
    ]
@@ -240,13 +240,6 @@
    "nombre": "Teruel",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 2,
-     "tmax": 18,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": -3,
      "tmax": 10,
@@ -258,20 +251,20 @@
      "tmin": -1,
      "tmax": 12,
      "cielo": "Muy nuboso",
-     "lluvia": 5
+     "lluvia": 15
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 0,
+     "tmax": 13,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
     }
    ]
   },
   "50297": {
    "nombre": "Zaragoza",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 4,
-     "tmax": 17,
-     "cielo": "Nubes altas",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 8,
@@ -281,9 +274,16 @@
     },
     {
      "fecha": "2026-12-28",
-     "tmin": 9,
-     "tmax": 17,
-     "cielo": "Nubes altas",
+     "tmin": 10,
+     "tmax": 16,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 5,
+     "tmax": 15,
+     "cielo": "Poco nuboso",
      "lluvia": 0
     }
    ]
@@ -292,25 +292,25 @@
    "nombre": "Oviedo",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 1,
-     "tmax": 16,
-     "cielo": "Muy nuboso",
+     "fecha": "2026-12-27",
+     "tmin": 8,
+     "tmax": 12,
+     "cielo": "Muy nuboso con lluvia escasa",
      "lluvia": 0
     },
     {
-     "fecha": "2026-12-27",
-     "tmin": 9,
-     "tmax": 12,
-     "cielo": "Cubierto con lluvia",
+     "fecha": "2026-12-28",
+     "tmin": 10,
+     "tmax": 13,
+     "cielo": "Muy nuboso con lluvia",
      "lluvia": 100
     },
     {
-     "fecha": "2026-12-28",
-     "tmin": 8,
+     "fecha": "2026-12-29",
+     "tmin": 7,
      "tmax": 13,
-     "cielo": "Cubierto con lluvia escasa",
-     "lluvia": 95
+     "cielo": "Nubes altas",
+     "lluvia": 0
     }
    ]
   },
@@ -318,17 +318,10 @@
    "nombre": "Palma",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 7,
-     "tmax": 21,
-     "cielo": "Niebla ",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 4,
-     "tmax": 18,
-     "cielo": "Nuboso",
+     "tmax": 19,
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
@@ -337,6 +330,13 @@
      "tmax": 18,
      "cielo": "Despejado",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 9,
+     "tmax": 18,
+     "cielo": "Intervalos nubosos con lluvia escasa",
+     "lluvia": 60
     }
    ]
   },
@@ -344,25 +344,25 @@
    "nombre": "Las Palmas de Gran Canaria",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 17,
-     "tmax": 22,
-     "cielo": "Calima",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 17,
      "tmax": 21,
      "cielo": "Nuboso",
-     "lluvia": 10
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
      "tmin": 17,
      "tmax": 21,
-     "cielo": "Cubierto",
+     "cielo": "Muy nuboso",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 17,
+     "tmax": 21,
+     "cielo": "Muy nuboso",
+     "lluvia": 15
     }
    ]
   },
@@ -370,25 +370,25 @@
    "nombre": "Santa Cruz de Tenerife",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 17,
-     "tmax": 22,
-     "cielo": "Calima",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 17,
      "tmax": 22,
-     "cielo": "Intervalos nubosos",
-     "lluvia": 35
+     "cielo": "Poco nuboso",
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
      "tmin": 17,
      "tmax": 22,
-     "cielo": "Intervalos nubosos",
-     "lluvia": 10
+     "cielo": "Despejado",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 18,
+     "tmax": 22,
+     "cielo": "Nuboso",
+     "lluvia": 20
     }
    ]
   },
@@ -396,18 +396,11 @@
    "nombre": "Santander",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 7,
-     "tmax": 15,
-     "cielo": "Muy nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
-     "tmin": 12,
+     "tmin": 11,
      "tmax": 14,
      "cielo": "Cubierto con lluvia",
-     "lluvia": 100
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
@@ -415,6 +408,13 @@
      "tmax": 15,
      "cielo": "Cubierto con lluvia",
      "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 10,
+     "tmax": 14,
+     "cielo": "Intervalos nubosos",
+     "lluvia": 20
     }
    ]
   },
@@ -422,25 +422,25 @@
    "nombre": "Burgos",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": -2,
-     "tmax": 10,
-     "cielo": "Nubes altas",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 2,
      "tmax": 7,
      "cielo": "Cubierto",
-     "lluvia": 10
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
      "tmin": 5,
      "tmax": 10,
-     "cielo": "Muy nuboso",
-     "lluvia": 35
+     "cielo": "Cubierto con lluvia escasa",
+     "lluvia": 70
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 2,
+     "tmax": 10,
+     "cielo": "Nuboso",
+     "lluvia": 0
     }
    ]
   },
@@ -448,24 +448,24 @@
    "nombre": "León",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": -1,
-     "tmax": 11,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": -1,
      "tmax": 9,
-     "cielo": "Nubes altas",
-     "lluvia": 5
+     "cielo": "Intervalos nubosos",
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
-     "tmin": 1,
-     "tmax": 13,
+     "tmin": 0,
+     "tmax": 14,
      "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 0,
+     "tmax": 9,
+     "cielo": "Muy nuboso",
      "lluvia": 0
     }
    ]
@@ -474,23 +474,23 @@
    "nombre": "Palencia",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": -3,
-     "tmax": 7,
-     "cielo": "Niebla ",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": -3,
      "tmax": 7,
-     "cielo": "Cubierto",
+     "cielo": "Muy nuboso",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
-     "tmin": -1,
+     "tmin": 1,
      "tmax": 12,
+     "cielo": "Cubierto",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 1,
+     "tmax": 10,
      "cielo": "Muy nuboso",
      "lluvia": 0
     }
@@ -500,17 +500,10 @@
    "nombre": "Salamanca",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": -2,
-     "tmax": 12,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": -4,
      "tmax": 8,
-     "cielo": "Muy nuboso",
+     "cielo": "Cubierto",
      "lluvia": 0
     },
     {
@@ -519,19 +512,19 @@
      "tmax": 10,
      "cielo": "Cubierto",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 1,
+     "tmax": 10,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
     }
    ]
   },
   "40194": {
    "nombre": "Segovia",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 3,
-     "tmax": 16,
-     "cielo": "Nubes altas",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": -1,
@@ -544,7 +537,14 @@
      "tmin": 1,
      "tmax": 11,
      "cielo": "Cubierto",
-     "lluvia": 35
+     "lluvia": 45
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 2,
+     "tmax": 10,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
     }
    ]
   },
@@ -552,25 +552,25 @@
    "nombre": "Soria",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": -2,
-     "tmax": 18,
-     "cielo": "Nubes altas",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": -3,
      "tmax": 8,
      "cielo": "Muy nuboso",
-     "lluvia": 20
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
      "tmin": 1,
      "tmax": 14,
      "cielo": "Intervalos nubosos con lluvia escasa",
-     "lluvia": 75
+     "lluvia": 95
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 0,
+     "tmax": 13,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
     }
    ]
   },
@@ -578,23 +578,23 @@
    "nombre": "Valladolid",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": -3,
-     "tmax": 6,
-     "cielo": "Niebla ",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": -2,
      "tmax": 7,
-     "cielo": "Cubierto",
+     "cielo": "Muy nuboso",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
      "tmin": 1,
      "tmax": 11,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 2,
+     "tmax": 10,
      "cielo": "Muy nuboso",
      "lluvia": 0
     }
@@ -604,13 +604,6 @@
    "nombre": "Zamora",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": -2,
-     "tmax": 7,
-     "cielo": "Niebla ",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": -3,
      "tmax": 6,
@@ -623,6 +616,13 @@
      "tmax": 8,
      "cielo": "Cubierto",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 2,
+     "tmax": 9,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
     }
    ]
   },
@@ -630,17 +630,10 @@
    "nombre": "Ávila",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 2,
-     "tmax": 18,
-     "cielo": "Nubes altas",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": -2,
      "tmax": 9,
-     "cielo": "Muy nuboso",
+     "cielo": "Cubierto",
      "lluvia": 0
     },
     {
@@ -648,20 +641,20 @@
      "tmin": 0,
      "tmax": 10,
      "cielo": "Cubierto",
-     "lluvia": 10
+     "lluvia": 15
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 0,
+     "tmax": 14,
+     "cielo": "Nuboso",
+     "lluvia": 0
     }
    ]
   },
   "02003": {
    "nombre": "Albacete",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 1,
-     "tmax": 18,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 0,
@@ -673,6 +666,13 @@
      "fecha": "2026-12-28",
      "tmin": 1,
      "tmax": 13,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 0,
+     "tmax": 14,
      "cielo": "Nubes altas",
      "lluvia": 0
     }
@@ -681,13 +681,6 @@
   "13034": {
    "nombre": "Ciudad Real",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": -1,
-     "tmax": 17,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": -1,
@@ -698,6 +691,13 @@
     {
      "fecha": "2026-12-28",
      "tmin": 5,
+     "tmax": 13,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 2,
      "tmax": 13,
      "cielo": "Nubes altas",
      "lluvia": 0
@@ -708,13 +708,6 @@
    "nombre": "Cuenca",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 2,
-     "tmax": 21,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 2,
      "tmax": 13,
@@ -725,6 +718,13 @@
      "fecha": "2026-12-28",
      "tmin": 2,
      "tmax": 15,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 2,
+     "tmax": 16,
      "cielo": "Poco nuboso",
      "lluvia": 0
     }
@@ -733,13 +733,6 @@
   "19130": {
    "nombre": "Guadalajara",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 0,
-     "tmax": 18,
-     "cielo": "Nubes altas",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 1,
@@ -751,7 +744,14 @@
      "fecha": "2026-12-28",
      "tmin": 4,
      "tmax": 16,
-     "cielo": "Nubes altas",
+     "cielo": "Muy nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 3,
+     "tmax": 16,
+     "cielo": "Poco nuboso",
      "lluvia": 0
     }
    ]
@@ -759,13 +759,6 @@
   "45168": {
    "nombre": "Toledo",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 1,
-     "tmax": 16,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": -1,
@@ -779,6 +772,13 @@
      "tmax": 15,
      "cielo": "Nubes altas",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 2,
+     "tmax": 14,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
     }
    ]
   },
@@ -786,38 +786,31 @@
    "nombre": "Barcelona",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 10,
-     "tmax": 17,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 8,
      "tmax": 15,
-     "cielo": "Nubes altas",
+     "cielo": "Nuboso",
      "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
      "tmin": 10,
      "tmax": 17,
-     "cielo": "Nubes altas",
+     "cielo": "Poco nuboso",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 10,
+     "tmax": 15,
+     "cielo": "Cubierto",
+     "lluvia": 30
     }
    ]
   },
   "17079": {
    "nombre": "Girona",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 7,
-     "tmax": 17,
-     "cielo": "Niebla ",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 3,
@@ -831,19 +824,19 @@
      "tmax": 18,
      "cielo": "Poco nuboso",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 5,
+     "tmax": 15,
+     "cielo": "Nuboso",
+     "lluvia": 0
     }
    ]
   },
   "25120": {
    "nombre": "Lleida",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 2,
-     "tmax": 12,
-     "cielo": "Niebla ",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 0,
@@ -857,19 +850,19 @@
      "tmax": 15,
      "cielo": "Cubierto",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 3,
+     "tmax": 10,
+     "cielo": "Muy nuboso",
+     "lluvia": 0
     }
    ]
   },
   "43148": {
    "nombre": "Tarragona",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 8,
-     "tmax": 18,
-     "cielo": "Nubes altas",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 7,
@@ -883,19 +876,19 @@
      "tmax": 20,
      "cielo": "Poco nuboso",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 7,
+     "tmax": 16,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
     }
    ]
   },
   "03014": {
    "nombre": "Alicante",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 11,
-     "tmax": 21,
-     "cielo": "Despejado",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 10,
@@ -907,6 +900,13 @@
      "fecha": "2026-12-28",
      "tmin": 8,
      "tmax": 19,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 9,
+     "tmax": 18,
      "cielo": "Poco nuboso",
      "lluvia": 0
     }
@@ -916,13 +916,6 @@
    "nombre": "Castellón de la Plana",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 7,
-     "tmax": 19,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 7,
      "tmax": 18,
@@ -933,7 +926,14 @@
      "fecha": "2026-12-28",
      "tmin": 10,
      "tmax": 18,
-     "cielo": "Nubes altas",
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 9,
+     "tmax": 17,
+     "cielo": "Poco nuboso",
      "lluvia": 0
     }
    ]
@@ -941,13 +941,6 @@
   "46250": {
    "nombre": "Valencia",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 8,
-     "tmax": 19,
-     "cielo": "Despejado",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 6,
@@ -959,7 +952,14 @@
      "fecha": "2026-12-28",
      "tmin": 8,
      "tmax": 19,
-     "cielo": "Nubes altas",
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 8,
+     "tmax": 18,
+     "cielo": "Poco nuboso",
      "lluvia": 0
     }
    ]
@@ -967,13 +967,6 @@
   "06015": {
    "nombre": "Badajoz",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 1,
-     "tmax": 17,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": -1,
@@ -983,6 +976,13 @@
     },
     {
      "fecha": "2026-12-28",
+     "tmin": 4,
+     "tmax": 17,
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
      "tmin": 4,
      "tmax": 17,
      "cielo": "Nubes altas",
@@ -994,17 +994,10 @@
    "nombre": "Cáceres",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 3,
-     "tmax": 16,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 3,
      "tmax": 13,
-     "cielo": "Poco nuboso",
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
@@ -1012,6 +1005,13 @@
      "tmin": 5,
      "tmax": 14,
      "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 5,
+     "tmax": 15,
+     "cielo": "Poco nuboso",
      "lluvia": 0
     }
    ]
@@ -1020,25 +1020,25 @@
    "nombre": "A Coruña",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 9,
-     "tmax": 17,
-     "cielo": "Muy nuboso con lluvia escasa",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 12,
      "tmax": 15,
      "cielo": "Cubierto con lluvia escasa",
-     "lluvia": 90
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
-     "tmin": 11,
+     "tmin": 12,
      "tmax": 16,
-     "cielo": "Muy nuboso",
+     "cielo": "Nuboso",
      "lluvia": 10
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 8,
+     "tmax": 15,
+     "cielo": "Nuboso",
+     "lluvia": 0
     }
    ]
   },
@@ -1046,24 +1046,24 @@
    "nombre": "Lugo",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 1,
-     "tmax": 13,
+     "fecha": "2026-12-27",
+     "tmin": 5,
+     "tmax": 9,
      "cielo": "Cubierto",
      "lluvia": 0
-    },
-    {
-     "fecha": "2026-12-27",
-     "tmin": 6,
-     "tmax": 10,
-     "cielo": "Cubierto con lluvia escasa",
-     "lluvia": 100
     },
     {
      "fecha": "2026-12-28",
      "tmin": 7,
      "tmax": 11,
      "cielo": "Muy nuboso",
+     "lluvia": 5
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 5,
+     "tmax": 12,
+     "cielo": "Nubes altas",
      "lluvia": 0
     }
    ]
@@ -1071,13 +1071,6 @@
   "32054": {
    "nombre": "Ourense",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 3,
-     "tmax": 14,
-     "cielo": "Muy nuboso",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 6,
@@ -1087,8 +1080,15 @@
     },
     {
      "fecha": "2026-12-28",
-     "tmin": 5,
-     "tmax": 16,
+     "tmin": 7,
+     "tmax": 15,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 6,
+     "tmax": 14,
      "cielo": "Poco nuboso",
      "lluvia": 0
     }
@@ -1098,24 +1098,24 @@
    "nombre": "Pontevedra",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 7,
-     "tmax": 15,
-     "cielo": "Muy nuboso",
+     "fecha": "2026-12-27",
+     "tmin": 9,
+     "tmax": 14,
+     "cielo": "Nubes altas",
      "lluvia": 0
     },
     {
-     "fecha": "2026-12-27",
-     "tmin": 8,
-     "tmax": 14,
-     "cielo": "Intervalos nubosos",
-     "lluvia": 40
+     "fecha": "2026-12-28",
+     "tmin": 9,
+     "tmax": 16,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
     },
     {
-     "fecha": "2026-12-28",
-     "tmin": 8,
-     "tmax": 17,
-     "cielo": "Poco nuboso",
+     "fecha": "2026-12-29",
+     "tmin": 5,
+     "tmax": 15,
+     "cielo": "Nubes altas",
      "lluvia": 0
     }
    ]
@@ -1123,13 +1123,6 @@
   "28079": {
    "nombre": "Madrid",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 3,
-     "tmax": 15,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 1,
@@ -1143,19 +1136,19 @@
      "tmax": 14,
      "cielo": "Nubes altas",
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 4,
+     "tmax": 14,
+     "cielo": "Poco nuboso",
+     "lluvia": 0
     }
    ]
   },
   "30030": {
    "nombre": "Murcia",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 6,
-     "tmax": 22,
-     "cielo": "Despejado",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 6,
@@ -1167,7 +1160,14 @@
      "fecha": "2026-12-28",
      "tmin": 6,
      "tmax": 19,
-     "cielo": "Poco nuboso",
+     "cielo": "Nubes altas",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 6,
+     "tmax": 20,
+     "cielo": "Nubes altas",
      "lluvia": 0
     }
    ]
@@ -1176,25 +1176,25 @@
    "nombre": "Pamplona",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 3,
-     "tmax": 18,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 5,
      "tmax": 9,
      "cielo": "Cubierto con lluvia",
-     "lluvia": 100
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
      "tmin": 7,
-     "tmax": 12,
-     "cielo": "Cubierto con lluvia escasa",
+     "tmax": 11,
+     "cielo": "Cubierto con lluvia",
      "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 2,
+     "tmax": 11,
+     "cielo": "Intervalos nubosos",
+     "lluvia": 10
     }
    ]
   },
@@ -1202,18 +1202,11 @@
    "nombre": "Bilbao",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 1,
-     "tmax": 16,
-     "cielo": "Nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
-     "tmin": 7,
+     "tmin": 6,
      "tmax": 13,
      "cielo": "Cubierto con lluvia",
-     "lluvia": 100
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
@@ -1221,6 +1214,13 @@
      "tmax": 14,
      "cielo": "Cubierto con lluvia",
      "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 4,
+     "tmax": 15,
+     "cielo": "Nuboso con lluvia escasa",
+     "lluvia": 85
     }
    ]
   },
@@ -1228,25 +1228,25 @@
    "nombre": "San Sebastián",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 6,
-     "tmax": 15,
-     "cielo": "Nuboso",
+     "fecha": "2026-12-27",
+     "tmin": 10,
+     "tmax": 13,
+     "cielo": "Cubierto con lluvia",
      "lluvia": 0
     },
     {
-     "fecha": "2026-12-27",
-     "tmin": 10,
+     "fecha": "2026-12-28",
+     "tmin": 11,
      "tmax": 14,
      "cielo": "Cubierto con lluvia",
      "lluvia": 100
     },
     {
-     "fecha": "2026-12-28",
-     "tmin": 12,
-     "tmax": 15,
-     "cielo": "Cubierto con lluvia",
-     "lluvia": 100
+     "fecha": "2026-12-29",
+     "tmin": 6,
+     "tmax": 14,
+     "cielo": "Intervalos nubosos con lluvia escasa",
+     "lluvia": 75
     }
    ]
   },
@@ -1254,25 +1254,25 @@
    "nombre": "Vitoria-Gasteiz",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 1,
-     "tmax": 14,
-     "cielo": "Nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
-     "tmin": 3,
+     "tmin": 2,
      "tmax": 8,
      "cielo": "Cubierto con lluvia",
-     "lluvia": 100
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
      "tmin": 7,
-     "tmax": 10,
+     "tmax": 11,
      "cielo": "Cubierto con lluvia",
      "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 3,
+     "tmax": 11,
+     "cielo": "Muy nuboso con lluvia escasa",
+     "lluvia": 80
     }
    ]
   },
@@ -1280,38 +1280,31 @@
    "nombre": "Logroño",
    "dias": [
     {
-     "fecha": "2026-12-26",
-     "tmin": 4,
-     "tmax": 17,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
-    {
      "fecha": "2026-12-27",
      "tmin": 4,
      "tmax": 11,
      "cielo": "Cubierto con lluvia escasa",
-     "lluvia": 100
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
-     "tmin": 8,
+     "tmin": 9,
      "tmax": 13,
      "cielo": "Cubierto con lluvia escasa",
      "lluvia": 100
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 4,
+     "tmax": 13,
+     "cielo": "Nuboso",
+     "lluvia": 0
     }
    ]
   },
   "51001": {
    "nombre": "Ceuta",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 11,
-     "tmax": 19,
-     "cielo": "Poco nuboso",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 13,
@@ -1323,21 +1316,21 @@
      "fecha": "2026-12-28",
      "tmin": 12,
      "tmax": 18,
-     "cielo": "Nuboso",
-     "lluvia": 10
+     "cielo": "Muy nuboso",
+     "lluvia": 5
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 14,
+     "tmax": 18,
+     "cielo": "Cubierto",
+     "lluvia": 0
     }
    ]
   },
   "52001": {
    "nombre": "Melilla",
    "dias": [
-    {
-     "fecha": "2026-12-26",
-     "tmin": 10,
-     "tmax": 19,
-     "cielo": "Despejado",
-     "lluvia": 0
-    },
     {
      "fecha": "2026-12-27",
      "tmin": 12,
@@ -1350,6 +1343,13 @@
      "tmin": 11,
      "tmax": 18,
      "cielo": "Cubierto",
+     "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-29",
+     "tmin": 10,
+     "tmax": 18,
+     "cielo": "Nubes altas",
      "lluvia": 0
     }
    ]
