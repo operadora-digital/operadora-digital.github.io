@@ -59,6 +59,12 @@ p{margin:0;max-width:62ch}
 .tabla li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:6px 48px;padding:26px 0;border-top:1px solid #c9c8d3}
 .tabla p{color:var(--suave)}
 @media(max-width:700px){.tabla li{grid-template-columns:minmax(0,1fr)}}
+/* estilos: el mismo mensaje contado de cuatro maneras */
+.est{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px;margin:44px 0 36px;padding:0;list-style:none}
+.est video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#000}
+.est h3{margin-top:16px}.est p{color:var(--suave);font-size:17px;margin-top:4px}
+.est-nota{color:var(--suave)}
+@media(max-width:900px){.est{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .caso{background:var(--noche);color:#fff}
 .caso .rej{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,5vw,72px);align-items:center}
 .caso p{color:#cfcdda;margin-top:20px}
@@ -90,7 +96,7 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px
 <body>
 <header class="top"><div class="in">
  <a class="logo" href="/" aria-label="Operadora Digital, inicio"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 32 46 14M14 32l32 18M46 14v36" stroke="#1b1a22" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="14" cy="32" r="9" fill="#c4502f"/><circle cx="46" cy="14" r="7" fill="#fff" stroke="#1b1a22" stroke-width="4"/><circle cx="46" cy="50" r="8" fill="#1b1a22"/></svg>Operadora Digital</a>
- <nav aria-label="Secciones"><a href="#que">Qué hacemos</a><a href="#caso">Un ejemplo</a><a href="#proyectos">Proyectos</a></nav>
+ <nav aria-label="Secciones"><a href="#que">Qué hacemos</a><a href="#estilos">Estilos</a><a href="#caso">Un ejemplo</a><a href="#proyectos">Proyectos</a></nav>
  <a class="btn" href="#contacto">Contacto</a>
 </div></header>
 
@@ -117,6 +123,19 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px
   <li><h3>LinkedIn</h3><p>Página de empresa completa y contenido para llegar a otras empresas.</p></li>
   <li><h3>Google</h3><p>Páginas que contestan lo que tus clientes buscan, y datos para saber qué funciona.</p></li>
  </ul>
+</div></section>
+
+<section class="sec" id="estilos"><div class="in">
+ <h2>El mismo arroz, en cuatro estilos</h2>
+ <p class="est-nota" style="margin-top:18px">Tú eliges cómo se ve tu negocio. Estos son ejemplos nuestros para un restaurante inventado; en los tuyos salen tus platos, con las fotos que nos mandes.</p>
+ <ul class="est">
+  <li><video controls preload="none" playsinline poster="img/estilos/real.webp" src="img/estilos/real.mp4" aria-label="Ejemplo de estilo vídeo real: jueves de arroz en un restaurante inventado"></video><h3>Vídeo real</h3><p>Para cocina de producto y locales clásicos.</p></li>
+  <li><video controls preload="none" playsinline poster="img/estilos/recortes.webp" src="img/estilos/recortes.mp4" aria-label="Ejemplo de estilo recortes: jueves de arroz en un restaurante inventado"></video><h3>Recortes</h3><p>Para bares informales y cercanos.</p></li>
+  <li><video controls preload="none" playsinline poster="img/estilos/acuarela.webp" src="img/estilos/acuarela.mp4" aria-label="Ejemplo de estilo acuarela: jueves de arroz en un restaurante inventado"></video><h3>Acuarela</h3><p>Para casas de comidas con historia.</p></li>
+  <li><video controls preload="none" playsinline poster="img/estilos/letras.webp" src="img/estilos/letras.mp4" aria-label="Ejemplo de estilo solo letras: jueves de arroz en un restaurante inventado"></video><h3>Solo letras</h3><p>Para el menú del día, avisos y ofertas.</p></li>
+ </ul>
+ <a class="btn" href="mailto:hola@operadoradigital.es?subject=Las%20redes%20de%20mi%20restaurante&amp;body=Nombre%20del%20local%3A%0ACiudad%3A%0AInstagram%20o%20web%3A%0AEstilo%20que%20me%20gusta%3A%0A" data-goatcounter-click="od-estilos-correo">Dinos el nombre de tu local</a>
+ <p class="est-nota" style="margin-top:18px;font-size:16px">Te contestamos por correo qué cambiaríamos en tus redes. Si el botón no abre tu correo, escribe a hola@operadoradigital.es.</p>
 </div></section>
 
 <section class="sec caso" id="caso"><div class="in rej">
